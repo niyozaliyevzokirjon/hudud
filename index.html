@@ -61,13 +61,30 @@ label{font-size:12px;color:var(--mu)}
 .card{background:color-mix(in srgb,var(--cd) 86%,transparent)}
 #wk b,#days button{background:color-mix(in srgb,var(--cd) 86%,transparent)}
 #rw{background:color-mix(in srgb,var(--cd) 86%,transparent);border:1px solid var(--bd);border-radius:14px;padding:10px}
+
+.scr.on{animation:scrIn .26s ease both}
+@keyframes scrIn{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+button,.fab{transition:transform .12s ease,opacity .12s,background-color .2s,border-color .2s}
+button:active,.fab:active{transform:scale(.95);opacity:.85}
+#bGo:active{transform:scale(.96)}
+.fab{display:flex;align-items:center;justify-content:center}
+.fab svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+#nav button{position:relative}
+#nav button.on::before{content:"";position:absolute;top:0;left:30%;right:30%;height:3px;border-radius:0 0 3px 3px;background:var(--ac)}
+#nav button b{font-size:0;line-height:0;margin-bottom:2px}
+#nav button svg{display:block;margin:0 auto;width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+input:focus,select:focus{outline:2px solid color-mix(in srgb,var(--ac) 60%,transparent);border-color:var(--ac)}
+.card{box-shadow:0 1px 2px rgba(0,0,0,.06)}
+.sh{border-radius:10px;height:44px;margin-bottom:8px;background:linear-gradient(90deg,var(--cd) 25%,color-mix(in srgb,var(--cd) 70%,var(--bd)) 50%,var(--cd) 75%);background-size:200% 100%;animation:shm 1.2s infinite}
+@keyframes shm{to{background-position:-200% 0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div id="app"><div id="ikbg"></div>
 <div class="scr on" id="sMap"><div id="map"></div>
-<button class="fab" id="bAv">👤</button><button class="fab" id="bSrch">🔍</button><div id="msg"></div><div id="nt"></div>
-<button class="fab" id="bLoc">📍</button><div id="pill"></div><button id="bGo"></button></div>
+<button class="fab" id="bAv">👤</button><button class="fab" id="bSrch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg></button><div id="msg"></div><div id="nt"></div>
+<button class="fab" id="bLoc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button><div id="pill"></div><button id="bGo"></button></div>
 <div class="scr" id="sSearch"><input id="q" autocapitalize="none"><div id="qr"></div></div>
 <div class="scr" id="sAct"><div id="wk"><button id="wP">‹</button><b id="wL"></b><button id="wN">›</button></div><div id="days"></div>
 <div id="rw"><svg id="rings" width="170" height="170" viewBox="0 0 170 170"></svg><div class="leg" id="leg"></div></div>
@@ -77,7 +94,7 @@ label{font-size:12px;color:var(--mu)}
 <div class="card"><input id="pp" type="tel"><input id="pe" type="email"><input id="pi"><label data-i="priv"></label></div>
 <div class="card soon" style="padding:24px" data-i="team"></div></div>
 </div>
-<div id="nav"><button data-n="Map"><b>🗺️</b><span data-i="tmap"></span></button><button data-n="Act"><b>📊</b><span data-i="tact"></span></button><button data-n="Ach"><b>🏆</b><span data-i="tach"></span></button><button data-n="Menu"><b>☰</b><span data-i="menu"></span></button></div>
+<div id="nav"><button data-n="Map"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg></b><span data-i="tmap"></span></button><button data-n="Act"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V11M12 20V5M19 20v-6"/></svg></b><span data-i="tact"></span></button><button data-n="Ach"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4v1a4 4 0 0 0 4 4M16 6h4v1a4 4 0 0 1-4 4M12 13v4M8 20h8M10 17h4"/></svg></b><span data-i="tach"></span></button><button data-n="Menu"><b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></b><span data-i="menu"></span></button></div>
 <div id="menu"><h2><span data-i="menu"></span><button id="mx">✕</button></h2>
 <div class="card"><label data-i="lang"></label><select id="mL"><option value="uz">Oʻzbekcha</option><option value="ru">Русский</option><option value="en">English</option></select>
 <label data-i="theme"></label><select id="mT"><option value="auto"></option><option value="dark"></option><option value="light"></option></select>
@@ -232,7 +249,7 @@ function auth(up){if(!SB)return;var e=$('ae').value.trim(),p=$('ap').value,u=$('
   U=r.data.user;aMsg('');rAuth();pullProfile()})}
 function note(o,k){o.innerHTML='<div class="soon"></div>';o.firstChild.textContent=t(k)}
 function doSearch(){var o=$('qr'),s=$('q').value.trim().replace(/[%,()*]/g,'');o.innerHTML='';
- if(!U){note(o,'needLogin');return}if(s.length<2)return;
+ if(!U){note(o,'needLogin');return}if(s.length<2)return;o.innerHTML='<div class="sh"></div><div class="sh"></div><div class="sh"></div>';
  SB.from('profiles').select('id,username,name,region,photo').or('username.ilike.%'+s+'%,name.ilike.%'+s+'%').limit(20).then(function(r){
   o.innerHTML='';var d=r.data||[];if(!d.length){note(o,'noRes');return}
   d.forEach(function(x){var c=document.createElement('div');c.className='card';c.style.cssText='display:flex;gap:12px;align-items:center';
@@ -292,7 +309,7 @@ function syncStats(f){if(!SB||!U)return Promise.resolve();claimPending();var td=
   return SB.from('daily').upsert({user_id:U.id,day:td,meters:D[td]||0},{onConflict:'user_id,day'})})}
 function cnt(q){return q.then(function(r){return r.count||0})}
 function listRows(el,d,v,idf){el.innerHTML='';(d||[]).forEach(function(x,i){var p=x.profiles||{},e=document.createElement('div'),a=document.createElement('span'),b=document.createElement('b');e.className='kv';a.textContent=(i+1)+'. '+(p.name||p.username||'?');b.textContent=v(x);if(U&&idf(x)===U.id)a.style.color='var(--ac)';e.appendChild(a);e.appendChild(b);el.appendChild(e)})}
-function loadRanks(){var td=dk(new Date()),m=D[td]||0,ta=totalArea();
+function loadRanks(){var td=dk(new Date()),m=D[td]||0,ta=totalArea();[$('t1'),$('t2')].forEach(function(e){if(e&&!e.children.length)e.innerHTML='<div class="sh"></div><div class="sh"></div><div class="sh"></div>'});
  Promise.resolve(syncStats()).then(function(){
   var bd=$('c1').lastChild.lastChild,bt=$('c2').lastChild.lastChild,
   dq=function(){return SB.from('daily').select('user_id',{count:'exact',head:true}).eq('day',td)},
