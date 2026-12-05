@@ -57,7 +57,7 @@ label{font-size:12px;color:var(--mu)}
 .leaflet-interactive,.leaflet-interactive:focus,.leaflet-container:focus{outline:none!important;-webkit-tap-highlight-color:transparent}
 #ab summary{font-weight:700;cursor:pointer}#abB{font-size:14px;line-height:1.5;margin-top:10px}#abB h4{margin:14px 0 4px}#abB ul{margin:0;padding-left:18px}#abB a{color:var(--ac)}
 .dk{filter:invert(1) hue-rotate(180deg) brightness(.92) contrast(.9) saturate(.8)}
-#ikbg{position:absolute;inset:0;background:url(bg-ikat.jpg) center/cover no-repeat;opacity:var(--ao);pointer-events:none}
+#ikbg{position:absolute;inset:0;background:center/cover no-repeat;opacity:var(--ao);pointer-events:none}
 .card{background:color-mix(in srgb,var(--cd) 86%,transparent)}
 #wk b,#days button{background:color-mix(in srgb,var(--cd) 86%,transparent)}
 #rw{background:color-mix(in srgb,var(--cd) 86%,transparent);border:1px solid var(--bd);border-radius:14px;padding:10px}
@@ -81,7 +81,7 @@ input:focus,select:focus{outline:2px solid color-mix(in srgb,var(--ac) 60%,trans
 </style>
 </head>
 <body>
-<div id="app"><div id="ikbg"></div>
+<div id="app"><div id="ikbg"></div><script>try{document.getElementById("ikbg").style.backgroundImage="url(bg-ikat"+(2+Math.floor(Math.random()*6))+".jpg)"}catch(e){}</script>
 <div class="scr on" id="sMap"><div id="map"></div>
 <button class="fab" id="bAv">👤</button><button class="fab" id="bSrch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg></button><div id="msg"></div><div id="nt"></div>
 <button class="fab" id="bLoc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button><div id="pill"></div><button id="bGo"></button></div>
