@@ -1,4 +1,4 @@
-var V='hudud-v4';
+var V='hudud-v5';
 var SHELL=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png',
 'bg-ikat2.jpg','bg-ikat3.jpg','bg-ikat4.jpg','bg-ikat5.jpg','bg-ikat6.jpg','bg-ikat7.jpg',
 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css',
@@ -13,7 +13,7 @@ self.addEventListener('fetch',function(e){
  var r=e.request;if(r.method!=='GET')return;
  var u=new URL(r.url);
  if(u.origin===location.origin){
-  e.respondWith(fetch(r).then(function(res){var cp=res.clone();caches.open(V).then(function(c){c.put(r,cp)});return res}).catch(function(){return caches.match(r).then(function(m){return m||caches.match('index.html')})}));
+  e.respondWith(fetch(r,{cache:'no-cache'}).then(function(res){var cp=res.clone();caches.open(V).then(function(c){c.put(r,cp)});return res}).catch(function(){return caches.match(r).then(function(m){return m||caches.match('index.html')})}));
  }else if(u.hostname==='cdnjs.cloudflare.com'){
   e.respondWith(caches.match(r).then(function(m){return m||fetch(r)}));
  }
