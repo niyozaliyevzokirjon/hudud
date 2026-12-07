@@ -47,8 +47,8 @@ label{font-size:12px;color:var(--mu)}
 #av{width:92px;height:92px;border-radius:50%;border:2px solid var(--ac);background:var(--cd) center/cover;position:relative;font-size:40px;display:flex;align-items:center;justify-content:center;flex:none}
 #av:not(.h)::before{content:'👤'}
 #av u{position:absolute;right:-4px;top:-4px;width:26px;height:26px;border-radius:50%;background:var(--ac);color:#fff;font-size:20px;text-decoration:none;text-align:center;line-height:25px}
-#menu,#pv{position:fixed;inset:0;z-index:3000;background:var(--bg);display:none;overflow:auto;padding:14px;padding-top:calc(14px + env(safe-area-inset-top,0px))}
-#menu h2,#pv h2{margin:0 0 10px;display:flex;justify-content:space-between}#menu h2 button,#pv h2 button{background:none;border:0;color:var(--tx);font-size:24px}
+#menu,#pv,#abo{position:fixed;inset:0;z-index:3000;background:var(--bg);display:none;overflow:auto;padding:14px;padding-top:calc(14px + env(safe-area-inset-top,0px))}
+#menu h2,#pv h2,#abo h2{margin:0 0 10px;display:flex;justify-content:space-between}#menu h2 button,#pv h2 button,#abo h2 button{background:none;border:0;color:var(--tx);font-size:24px}
 #lang{position:fixed;inset:0;z-index:5000;background:var(--bg);display:none;align-items:center;justify-content:center;padding:24px}
 .lw{width:100%;max-width:340px;text-align:center}.lw img{width:96px;border-radius:22px}.lw button{display:block;width:100%;padding:15px;margin-top:10px;border-radius:10px;border:1px solid var(--bd);background:var(--cd);color:var(--tx);font-size:17px;font-weight:600}
 #nt{position:absolute;z-index:1100;left:12px;right:12px;top:calc(70px + env(safe-area-inset-top,0px))}
@@ -112,7 +112,7 @@ input.sw:checked{background:var(--ac)}input.sw:checked::after{transform:translat
 #sProf .pcr input:focus{outline:0}
 #sProf .pnote{padding:0 6px;margin:-4px 0 12px}
 #sProf .pnote label{font-size:12px;color:var(--mu);line-height:1.4}
-#sProf .p-ph{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2'/%3E%3C/svg%3E")}#sProf .p-em{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='M3 7l9 6 9-6'/%3E%3C/svg%3E")}#sProf .p-in{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='4' width='16' height='16' rx='4'/%3E%3Ccircle cx='12' cy='12' r='3.5'/%3E%3Cpath d='M16.5 7.5h.01'/%3E%3C/svg%3E")}
+#sProf .p-ph,#pv .p-ph{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2'/%3E%3C/svg%3E")}#sProf .p-em,#pv .p-em{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='M3 7l9 6 9-6'/%3E%3C/svg%3E")}#sProf .p-in,#pv .p-in{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='4' y='4' width='16' height='16' rx='4'/%3E%3Ccircle cx='12' cy='12' r='3.5'/%3E%3Cpath d='M16.5 7.5h.01'/%3E%3C/svg%3E")}
 #sProf .ar{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;border-bottom:1px solid var(--bd)}
 #sProf .ar b{font-weight:500;word-break:break-all}
 #sProf label.ar{font-size:15px;color:var(--tx)}#sProf label.ar span{flex:1}
@@ -122,7 +122,7 @@ input.sw:checked{background:var(--ac)}input.sw:checked::after{transform:translat
 
 #nav button[data-n=Ach].on{color:var(--f2)}#nav button[data-n=Ach].on::before{background:linear-gradient(90deg,var(--f3),var(--f2),var(--f1))}
 
-#menu::before,#pv::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--bgimg) center/cover no-repeat;opacity:var(--ao);filter:brightness(1.1) saturate(1.3);pointer-events:none}
+#menu::before,#pv::before,#abo::before{content:"";position:fixed;inset:0;z-index:-1;background:var(--bgimg) center/cover no-repeat;opacity:var(--ao);filter:brightness(1.1) saturate(1.3);pointer-events:none}
 #menu .mc{padding:4px 14px}
 #menu .mrow{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;border-bottom:1px solid var(--bd)}
 #menu .mrow:last-child{border-bottom:0}
@@ -143,11 +143,9 @@ input.sw:checked{background:var(--ac)}input.sw:checked::after{transform:translat
 #menu .mb::before,#menu #ab summary::before{content:"";width:22px;height:22px;flex:none;background:currentColor;-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
 #menu #mS{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolygon points='7 4 20 12 7 20 7 4'/%3E%3C/svg%3E");color:var(--ac)}
 #menu #mI{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 4v11M7 11l5 5 5-5M5 20h14'/%3E%3C/svg%3E");color:var(--ac)}
-#menu #ab summary{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5M12 8h.01'/%3E%3C/svg%3E");color:var(--mu);border-bottom:0}
-#menu #ab[open] summary{border-bottom:1px solid var(--bd)}
+#menu #mA{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5M12 8h.01'/%3E%3C/svg%3E");color:var(--mu);border-bottom:0}
 #menu #mD{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 12c2-2.96 0-7-1-8 0 3.038-1.773 4.741-3 6-1.226 1.26-2 3.24-2 5a6 6 0 1 0 12 0c0-1.532-1.056-3.94-2-5-1.786 3-2.791 3-4 2z'/%3E%3C/svg%3E");color:transparent;background-image:linear-gradient(180deg,var(--f1),var(--f2) 50%,var(--f3));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 #menu #mD::before{background:linear-gradient(180deg,var(--f1),var(--f2) 50%,var(--f3))}
-#menu #ab{padding:0 14px}
 </style>
 <style>
 #zsp{position:fixed;inset:0;z-index:99999;background:#0d0d12;display:flex;align-items:center;justify-content:center;transition:opacity .35s}
@@ -166,21 +164,83 @@ input.sw:checked{background:var(--ac)}input.sw:checked::after{transform:translat
 @keyframes zpl{0%{opacity:0;transform:translateY(8px)}100%{opacity:1;transform:translateY(0)}}
 @keyframes zpw{to{opacity:0;transform:scale(1.06)}}
 </style>
+<style>
+/* v3 */
+.scr.on{animation:none}
+#sMap{z-index:0}
+#bSrch{left:70px;right:70px;width:auto;border-radius:23px;justify-content:flex-start;gap:10px;padding:0 16px;font-size:15px;color:var(--mu)}
+#bSrch span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#bNt{right:12px}
+#msg{left:12px;right:12px;top:calc(68px + env(safe-area-inset-top,0px))}
+#sMap.fm #msg{top:calc(112px + env(safe-area-inset-top,0px))}
+#nt{top:calc(116px + env(safe-area-inset-top,0px))}
+#sMap.fm #nt{top:calc(160px + env(safe-area-inset-top,0px))}
+#bMine{left:12px;bottom:70px}
+#bMine.on{background:var(--ac);border-color:var(--ac);color:#0d1a12}
+#fchip{position:absolute;z-index:1100;left:50%;transform:translateX(-50%);top:calc(68px + env(safe-area-inset-top,0px));max-width:calc(100% - 24px);display:none;align-items:center;gap:6px;background:var(--cd);border:1px solid var(--ac);border-radius:20px;padding:4px 4px 4px 14px;font-size:13px}
+#fchip span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#fchip button{flex:none;width:28px;height:28px;border-radius:50%;border:0;background:var(--bg);color:var(--tx);font-size:14px;padding:0}
+#pv .phero{text-align:center;padding:6px 0 14px}
+#pv .pav{width:100px;height:100px;margin:0 auto 12px;border-radius:50%;border:3px solid var(--ac);background:var(--cd) center/cover;display:flex;align-items:center;justify-content:center;font-size:40px;font-weight:600;color:var(--mu)}
+#pv .pnm{font-size:21px;font-weight:600}
+#pv .prg{font-size:14px;color:var(--mu);min-height:20px}
+#pv .pc{padding:2px 14px}
+#pv .pcr{display:flex;align-items:center;gap:12px;min-height:52px;border-bottom:1px solid var(--bd);color:var(--tx);text-decoration:none;word-break:break-all}
+#pv .pcr:last-child{border-bottom:0}
+#pv .pcr::before{content:"";width:22px;height:22px;flex:none;background:var(--mu);-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+#pv .pmapb{font:inherit;font-weight:600;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--ac);color:#0d1a12;border:0;font-size:15px;margin:0 0 12px;min-height:46px;border-radius:14px}
+#pv .pmapb svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linejoin:round}
+#abo .abh{display:flex;align-items:center;gap:14px;margin:6px 0 14px}
+#abo .abh img{width:64px;height:64px;border-radius:15px}
+#abo .abh b{font-size:22px;display:block}#abo .abh small{color:var(--mu);font-size:13px}
+#abo .abi{font-size:14px;line-height:1.5}
+#abo .abc h3{margin:2px 0 6px}
+#abo .abr{display:flex;gap:12px;padding:9px 0;border-bottom:1px solid var(--bd);font-size:14px;line-height:1.45}
+#abo .abr:last-child{border-bottom:0}
+#abo .abr>span{flex:none;width:22px;text-align:center}
+#abo .abr a{color:var(--ac)}
+#abo .abl{display:flex;align-items:center;gap:12px;min-height:48px;border-bottom:1px solid var(--bd);color:var(--tx);text-decoration:none;font-size:15px}
+#abo .abl:last-child{border-bottom:0}
+#abo .abl::before{content:"";width:22px;height:22px;flex:none;background:var(--ac);-webkit-mask:var(--ic) center/contain no-repeat;mask:var(--ic) center/contain no-repeat}
+#abo .ab-m{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='3' y='5' width='18' height='14' rx='2'/%3E%3Cpath d='M3 7l9 6 9-6'/%3E%3C/svg%3E")}
+#abo .ab-t{--ic:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M22 2 11 13M22 2l-7 20-4-9-9-4z'/%3E%3C/svg%3E")}
+#abo .abf{text-align:center;padding:18px 0 26px;color:var(--mu);font-size:13px}
+#abo .abz{display:inline-flex;background:#0d0d12;border-radius:18px;padding:12px;margin-bottom:10px}
+#abo .abf b{display:block;color:var(--tx);font-size:15px;margin-bottom:2px}
+#stk .stk{display:flex;align-items:center;gap:14px}
+#stk .sn{font-size:34px;font-weight:700;line-height:1;background:linear-gradient(180deg,var(--f1),var(--f2) 50%,var(--f3));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+#stk .sl{font-size:14px;color:var(--mu);margin-top:2px}
+#stk .sh2{font-size:12px;color:var(--mu);margin:10px 0 0;line-height:1.4}
+#stk .sd{display:flex;justify-content:space-between;margin-top:12px}
+#stk .sdy{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--mu)}
+#stk .sdy i{width:26px;height:26px;border-radius:50%;border:1px solid var(--bd);background:var(--bg)}
+#stk .sdy i.on{border:0;background:linear-gradient(135deg,var(--f3),var(--f2) 60%,var(--f1))}
+#stk .sdy.td{color:var(--tx);font-weight:700}
+#pst{display:flex;justify-content:center;align-items:center;gap:6px;font-size:14px;color:var(--mu);margin-top:6px}#pst:empty{display:none}#pst b{color:var(--f2);font-size:16px}
+.fxt{position:absolute;z-index:1150;transform:translate(-50%,-50%);font-size:26px;font-weight:800;color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.6),0 0 14px #3ddc84;pointer-events:none;white-space:nowrap;animation:fxu 1.7s ease-out forwards}
+@keyframes fxu{0%{opacity:0;transform:translate(-50%,-30%) scale(.7)}15%{opacity:1;transform:translate(-50%,-50%) scale(1.15)}100%{opacity:0;transform:translate(-50%,-190%) scale(1)}}
+#shr{position:fixed;inset:0;z-index:3500;background:rgba(0,0,0,.78);display:none;align-items:center;justify-content:center;padding:16px}
+#shr .shw{width:100%;max-width:380px;max-height:100%;display:flex;flex-direction:column;gap:10px;align-items:stretch}
+#shr h3{margin:0;color:#fff;text-align:center;font-size:16px}
+#shr canvas{width:100%;aspect-ratio:1080/1350;max-height:62vh;object-fit:contain;border-radius:14px}
+#shr .shb{display:flex;gap:10px}#shr .shb button{margin:0;flex:1}
+#shr #shb{background:var(--ac);color:#0d1a12;border:0}
+</style>
 </head>
 <body>
 <div id="zsp" role="img" aria-label="Zokki"><div class="zw"><svg width="130" height="130" viewBox="0 0 64 64"><defs><clipPath id="zpc"><polygon points="32,3 58,18 58,46 32,61 6,46 6,18"/></clipPath></defs><path class="zh" d="M32 3 L58 18 L58 46 L32 61"/><path class="zh" d="M32 3 L6 18 L6 46 L32 61"/><path class="zz" d="M22.24 43Q21.96 43 21.96 42.47Q21.96 41.94 22.21 41.66L36.8 22.79Q36.86 22.72 36.86 22.6Q36.86 22.48 36.55 22.48H27.08Q25.78 22.48 24.97 23.37Q24.69 23.67 24.56 24.05Q24.42 24.43 24.25 25.35Q24.07 26.27 24 26.34Q23.94 26.41 23.71 26.41Q23.49 26.41 23.43 26.32L23.66 21.53Q23.66 21 24.02 21H40.96Q41.21 21 41.21 21.5Q41.21 22 41.01 22.3L26.98 40.44Q26.94 40.52 26.8 40.71Q26.67 40.89 26.67 41.02Q26.67 41.44 27.39 41.44H38.39Q39.14 41.44 39.9 40.81Q40.67 40.18 41 39.11Q41.34 38.05 41.46 36.56Q41.51 36.32 41.78 36.32Q42.04 36.32 42.04 36.51V37.24L41.71 42.08Q41.7 42.25 41.7 42.41Q41.7 43 41.26 43Z"/><g clip-path="url(#zpc)"><g class="zs"><rect x="0" y="-4" width="9" height="72" fill="#ffffff" opacity=".22" transform="skewX(-20)"/></g></g></svg><svg class="zt" viewBox="0 0 72.59 9.8"><path class="zl" d="M0.66 9.8V9.3L7.64 0.37L7.71 0.64H0.74V0H8.4V0.5L1.42 9.43L1.35 9.16H8.55V9.8Z"/><path class="zl" d="M21.91 9.87Q20.82 9.87 19.88 9.5Q18.95 9.12 18.26 8.45Q17.57 7.77 17.19 6.87Q16.81 5.97 16.81 4.9Q16.81 3.83 17.19 2.93Q17.57 2.03 18.26 1.35Q18.95 0.68 19.88 0.3Q20.81 -0.07 21.91 -0.07Q23.01 -0.07 23.94 0.3Q24.86 0.67 25.55 1.35Q26.24 2.02 26.62 2.92Q27.01 3.83 27.01 4.9Q27.01 5.97 26.62 6.88Q26.24 7.78 25.55 8.45Q24.86 9.13 23.94 9.5Q23.01 9.87 21.91 9.87ZM21.91 9.22Q22.84 9.22 23.64 8.89Q24.44 8.57 25.03 7.98Q25.62 7.4 25.95 6.61Q26.28 5.83 26.28 4.9Q26.28 3.97 25.95 3.19Q25.63 2.4 25.03 1.82Q24.44 1.23 23.64 0.91Q22.84 0.58 21.91 0.58Q20.98 0.58 20.18 0.91Q19.38 1.23 18.78 1.82Q18.19 2.4 17.86 3.19Q17.53 3.97 17.53 4.9Q17.53 5.83 17.86 6.61Q18.19 7.39 18.78 7.98Q19.38 8.57 20.18 8.89Q20.98 9.22 21.91 9.22Z"/><path class="zl" d="M37.1 7.32 37.08 6.42 43.32 0H44.18L39.82 4.53L39.41 4.96ZM36.48 9.8V0H37.2V9.8ZM43.61 9.8 39.2 4.76 39.69 4.24 44.48 9.8Z"/><path class="zl" d="M53.95 7.32 53.92 6.42 60.16 0H61.02L56.66 4.53L56.25 4.96ZM53.33 9.8V0H54.04V9.8ZM60.45 9.8 56.04 4.76 56.54 4.24 61.32 9.8Z"/><path class="zl" d="M70.17 9.8V0H70.89V9.8Z"/></svg></div></div><script>(function(){var e=document.getElementById("zsp");if(!e)return;var d=false;function k(){if(d)return;d=true;e.classList.add("out");setTimeout(function(){if(e.parentNode)e.parentNode.removeChild(e)},400)}try{if(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches){e.parentNode.removeChild(e);return}}catch(x){}e.addEventListener("click",k);setTimeout(k,3300)})()</script>
 
-<div id="app"><div id="ikbg"></div><script>try{document.documentElement.style.setProperty("--bgimg","url(bg-ikat"+(2+Math.floor(Math.random()*6))+".jpg)")}catch(e){}</script>
+<div id="app"><div id="ikbg"></div><svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="flG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" style="stop-color:var(--f3)"/><stop offset=".5" style="stop-color:var(--f2)"/><stop offset="1" style="stop-color:var(--f1)"/></linearGradient></defs></svg><script>try{document.documentElement.style.setProperty("--bgimg","url(bg-ikat"+(2+Math.floor(Math.random()*6))+".jpg)")}catch(e){}</script>
 <div class="scr on" id="sMap"><div id="map"></div>
-<button class="fab" id="bAv">👤</button><button class="fab" id="bSrch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg></button><button class="fab" id="bNt" aria-label="Notifications" style="display:none"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span id="bNb"></span></button><div id="msg"></div><div id="nt"></div>
-<button class="fab" id="bLoc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button><div id="pill"></div><button id="bGo"></button></div>
+<button class="fab" id="bAv">👤</button><button class="fab" id="bSrch" style="right:12px"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg><span data-i="searchPh"></span></button><button class="fab" id="bNt" aria-label="Notifications" style="display:none"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8a6 6 0 1 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg><span id="bNb"></span></button><div id="msg"></div><div id="nt"></div>
+<button class="fab" id="bLoc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button><button class="fab" id="bMine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/></svg></button><div id="fchip"><span id="fchipT"></span><button id="fchipX" aria-label="Close">✕</button></div><div id="pill"></div><button id="bGo"></button></div>
 <div class="scr" id="sSearch"><input id="q" autocapitalize="none"><div id="qr"></div></div>
 <div class="scr" id="sAct"><div id="wk"><button id="wP">‹</button><b id="wL"></b><button id="wN">›</button></div><div id="days"></div>
 <div id="rw"><svg id="rings" width="170" height="170" viewBox="0 0 170 170"></svg><div class="leg" id="leg"></div></div>
 <div class="hw"><button id="hW"></button><button id="hH"></button></div></div>
-<div class="scr" id="sAch"><div class="card"><h3 data-i="today"></h3><div id="c1"></div></div><div class="card"><h3 id="c2h"></h3><div id="c2"></div></div><div class="card"><h3 data-i="top1"></h3><div id="t1"></div></div><div class="card"><h3 data-i="top2"></h3><div id="t2"></div></div></div>
+<div class="scr" id="sAch"><div class="card" id="stk"></div><div class="card"><h3 data-i="today"></h3><div id="c1"></div></div><div class="card"><h3 id="c2h"></h3><div id="c2"></div></div><div class="card"><h3 data-i="top1"></h3><div id="t1"></div></div><div class="card"><h3 data-i="top2"></h3><div id="t2"></div></div></div>
 <div class="scr" id="sProf">
-<div class="hero"><label id="av"><u>+</u><input type="file" id="ph" accept="image/*" style="display:none"></label><input id="pn" class="hn"><input id="pr" class="hr"></div>
+<div class="hero"><label id="av"><u>+</u><input type="file" id="ph" accept="image/*" style="display:none"></label><input id="pn" class="hn"><input id="pr" class="hr"><div id="pst"></div></div>
 <div class="card" id="auth"><div id="aIn"><input id="ae" type="email" placeholder="Email" autocapitalize="none"><input id="au" autocapitalize="none"><input id="ap" type="password"><button class="s" id="aS1" data-i="signin"></button><button class="s" id="aS2" data-i="signup"></button></div><div id="aOut" style="display:none"><div class="ar"><b id="aMail"></b></div><label class="ar" for="aPub"><span data-i="pub"></span><input type="checkbox" id="aPub" class="sw"></label><button class="s" id="aS3" data-i="signout"></button></div><div id="aM" style="font-size:12px;color:var(--mu);margin-top:6px"></div></div>
 <div class="card pc"><div class="pcr p-ph"><input id="pp" type="tel"></div><div class="pcr p-em"><input id="pe" type="email"></div><div class="pcr p-in"><input id="pi"></div></div>
 <div class="pnote"><label data-i="priv"></label></div>
@@ -199,8 +259,10 @@ input.sw:checked{background:var(--ac)}input.sw:checked::after{transform:translat
 <div class="mrow"><label data-i="wgt"></label><input id="mw" type="number" inputmode="numeric"></div>
 <div class="mrow"><label for="mShare" data-i="share"></label><input type="checkbox" id="mShare" class="sw"></div></div>
 <div class="card mc"><button class="mb" id="mS"></button><button class="mb" id="mI" style="display:none"></button><button class="mb" id="mD"></button></div>
-<details class="card" id="ab"><summary id="abS"></summary><div id="abB"></div></details></div>
+<div class="card mc"><button class="mb" id="mA"></button></div></div>
 <div id="pv"><h2><span id="pvT"></span><button id="pvx">✕</button></h2><div id="pvB"></div></div>
+<div id="abo"><h2><span id="aboT"></span><button id="abx">✕</button></h2><div id="aboB"></div></div>
+<div id="shr"><div class="shw"><h3 id="shT"></h3><canvas id="shc" width="1080" height="1350"></canvas><div class="shb"><button class="s" id="shb"></button><button class="s" id="shx2"></button></div></div></div>
 <div id="lang"><div class="lw"><img src="icon-192.png" alt=""><h2>Hudud</h2><p style="color:var(--mu)">Tilni tanlang · Выберите язык · Choose language</p>
 <button data-l="uz">Oʻzbekcha</button><button data-l="ru">Русский</button><button data-l="en">English</button></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
@@ -208,11 +270,11 @@ input.sw:checked{background:var(--ac)}input.sw:checked::after{transform:translat
 <script src="https://cdn.jsdelivr.net/npm/@turf/turf@6.5.0/turf.min.js"></script>
 <script>
 (function(){
-var K='start stop searching accLow acc gpsErr noGps cross closed simMsg confirm tmap tsearch tact tach cal steps dist kg cm enter today total tcount tarea rank soon pname region phone email insta team priv searchPh menu lang theme auto dark light goals gcal gst hgt wgt test wipe install about later u2 uha um ukm prof since signin signup signout uname pass needLogin noRes pub authErr okMail hidden top1 top2 tooFast share took ok left maptype mstd msat mdark ttcount ttarea'.split(' ');
+var K='start stop searching accLow acc gpsErr noGps cross closed simMsg confirm tmap tsearch tact tach cal steps dist kg cm enter today total tcount tarea rank soon pname region phone email insta team priv searchPh menu lang theme auto dark light goals gcal gst hgt wgt test wipe install about later u2 uha um ukm prof since signin signup signout uname pass needLogin noRes pub authErr okMail hidden top1 top2 tooFast share took ok left maptype mstd msat mdark ttcount ttarea fmine fof fshow streakL streakHint streakStart streakDone time shbtn by shTitle'.split(' ');
 var T={
-uz:'Boshlash|Toʻxtatish|GPS qidirilmoqda…|GPS aniqligi past ({0} m)|Aniqlik: {0} m|GPS xatosi: {0}|Brauzer GPS’ni qoʻllamaydi|Yoʻl kesishdi! +{0}|Halqa yopildi! +{0}|Sinov: virtual yugurish…|Barcha hududlar va tarix oʻchirilsinmi?|Xarita|Qidiruv|Faollik|Yutuqlar|Kaloriya|Qadamlar|Masofa|kg|sm|Kiriting|Bugun|Jami|Hududlar soni|Hudud hajmi|Reyting|Tez orada|Ism familiya|Hudud (shahar, viloyat)|Telefon|Email|Instagram|Jamoa, guruh, klan — tez orada|Bu maʼlumotlar hozircha faqat sizga koʻrinadi|Oʻyinchini qidirish…|Menyu|Til|Mavzu|Avto|Tungi|Yorugʻ|Maqsadlar|Kaloriya (kkal)|Qadamlar|Boʻy (sm)|Ogʻirlik (kg)|Sinov rejimi|Maʼlumotlarni oʻchirish|Oʻrnatish|Ilova haqida · v2.0|Tez orada: kirish, doʻstlar, maxfiylik|m²|km²|m|km|Profil|dan|Kirish|Roʻyxatdan oʻtish|Chiqish|Foydalanuvchi nomi (a-z, 0-9, _)|Parol (kamida 6 belgi)|Qidirish uchun avval Profil sahifasida kiring|Hech kim topilmadi|Aloqa maʼlumotlarim hammaga koʻrinsin|Xato: {0}|Emailingizga tasdiqlash xati yuborildi|Aloqa maʼlumotlari yopiq|Bugungi eng yaxshilar (masofa)|Umumiy eng yaxshilar (hudud)|Juda tez: mashina yoki velosiped hisobga olinmaydi|Hududlarim boshqa oʻyinchilarga koʻrinsin|{0} hududingizdan {1} oldi|Yaxshi|{0} kun qoldi|Xarita turi|Oddiy|Sun’iy yo‘ldosh|Qorong‘i|Bugun egallangan hududlar|Bugun egallangan hajm',
-ru:'Старт|Стоп|Поиск GPS…|Низкая точность GPS ({0} м)|Точность: {0} м|Ошибка GPS: {0}|Браузер не поддерживает GPS|Путь пересечён! +{0}|Круг замкнут! +{0}|Тест: виртуальный забег…|Удалить все территории и историю?|Карта|Поиск|Активность|Достижения|Калории|Шаги|Дистанция|кг|см|Введите|Сегодня|Всего|Количество зон|Площадь зон|Рейтинг|Скоро|Имя и фамилия|Регион (город, область)|Телефон|Email|Instagram|Команда, группа, клан — скоро|Эти данные пока видны только вам|Найти игрока…|Меню|Язык|Тема|Авто|Тёмная|Светлая|Цели|Калории (ккал)|Шаги|Рост (см)|Вес (кг)|Тестовый режим|Удалить данные|Установить|О приложении · v2.0|Скоро: вход, друзья, приватность|м²|км²|м|км|Профиль|с|Войти|Регистрация|Выйти|Имя пользователя (a-z, 0-9, _)|Пароль (не менее 6 символов)|Для поиска сначала войдите в Профиль|Никого не найдено|Показывать мои контакты всем|Ошибка: {0}|Письмо для подтверждения отправлено на email|Контакты скрыты|Лучшие сегодня (дистанция)|Лучшие за всё время (территория)|Слишком быстро: транспорт не засчитывается|Показывать мои территории другим|{0} забрал(а) у вас {1}|Ок|Осталось {0} дн.|Тип карты|Обычная|Спутник|Тёмная|Захвачено территорий сегодня|Захвачено сегодня (площадь)',
-en:'Start|Stop|Searching for GPS…|Low GPS accuracy ({0} m)|Accuracy: {0} m|GPS error: {0}|No GPS support|Path crossed! +{0}|Loop closed! +{0}|Test: virtual run…|Delete all territories and history?|Map|Search|Activity|Achievements|Calories|Steps|Distance|kg|cm|Enter|Today|Total|Zones|Area|Rank|Soon|Full name|Region (city, state)|Phone|Email|Instagram|Team, group, clan — soon|This info is only visible to you for now|Find a player…|Menu|Language|Theme|Auto|Dark|Light|Goals|Calories (kcal)|Steps|Height (cm)|Weight (kg)|Test mode|Delete data|Install|About · v2.0|Soon: sign-in, friends, privacy|m²|km²|m|km|Profile|since|Sign in|Sign up|Sign out|Username (a-z, 0-9, _)|Password (6+ characters)|Sign in on the Profile screen to search|No players found|Show my contacts to everyone|Error: {0}|Confirmation email sent|Contacts are private|Top today (distance)|Top overall (territory)|Too fast: vehicles are not counted|Show my territories to others|{0} took {1} from you|OK|{0} days left|Map type|Standard|Satellite|Dark|Zones claimed today|Area claimed today'};
+uz:'Boshlash|Toʻxtatish|GPS qidirilmoqda…|GPS aniqligi past ({0} m)|Aniqlik: {0} m|GPS xatosi: {0}|Brauzer GPS’ni qoʻllamaydi|Yoʻl kesishdi! +{0}|Halqa yopildi! +{0}|Sinov: virtual yugurish…|Barcha hududlar va tarix oʻchirilsinmi?|Xarita|Qidiruv|Faollik|Yutuqlar|Kaloriya|Qadamlar|Masofa|kg|sm|Kiriting|Bugun|Jami|Hududlar soni|Hudud hajmi|Reyting|Tez orada|Ism familiya|Hudud (shahar, viloyat)|Telefon|Email|Instagram|Jamoa, guruh, klan — tez orada|Bu maʼlumotlar hozircha faqat sizga koʻrinadi|Oʻyinchini qidirish…|Menyu|Til|Mavzu|Avto|Tungi|Yorugʻ|Maqsadlar|Kaloriya (kkal)|Qadamlar|Boʻy (sm)|Ogʻirlik (kg)|Sinov rejimi|Maʼlumotlarni oʻchirish|Oʻrnatish|Ilova haqida|Tez orada: kirish, doʻstlar, maxfiylik|m²|km²|m|km|Profil|dan|Kirish|Roʻyxatdan oʻtish|Chiqish|Foydalanuvchi nomi (a-z, 0-9, _)|Parol (kamida 6 belgi)|Qidirish uchun avval Profil sahifasida kiring|Hech kim topilmadi|Aloqa maʼlumotlarim hammaga koʻrinsin|Xato: {0}|Emailingizga tasdiqlash xati yuborildi|Aloqa maʼlumotlari yopiq|Bugungi eng yaxshilar (masofa)|Umumiy eng yaxshilar (hudud)|Juda tez: mashina yoki velosiped hisobga olinmaydi|Hududlarim boshqa oʻyinchilarga koʻrinsin|{0} hududingizdan {1} oldi|Yaxshi|{0} kun qoldi|Xarita turi|Oddiy|Sun’iy yo‘ldosh|Qorong‘i|Bugun egallangan hududlar|Bugun egallangan hajm|Faqat mening hududlarim|{0} hududlari|Xaritada koʻrsatish|kun ketma-ket|Seriyani saqlash uchun bugun yana {0} yuring|Seriyani boshlash uchun kuniga kamida 1 km yuring|Bugungi maqsad bajarildi|Vaqt|Ulashish|Zokki tomonidan|Yugurish natijasi',
+ru:'Старт|Стоп|Поиск GPS…|Низкая точность GPS ({0} м)|Точность: {0} м|Ошибка GPS: {0}|Браузер не поддерживает GPS|Путь пересечён! +{0}|Круг замкнут! +{0}|Тест: виртуальный забег…|Удалить все территории и историю?|Карта|Поиск|Активность|Достижения|Калории|Шаги|Дистанция|кг|см|Введите|Сегодня|Всего|Количество зон|Площадь зон|Рейтинг|Скоро|Имя и фамилия|Регион (город, область)|Телефон|Email|Instagram|Команда, группа, клан — скоро|Эти данные пока видны только вам|Найти игрока…|Меню|Язык|Тема|Авто|Тёмная|Светлая|Цели|Калории (ккал)|Шаги|Рост (см)|Вес (кг)|Тестовый режим|Удалить данные|Установить|О приложении|Скоро: вход, друзья, приватность|м²|км²|м|км|Профиль|с|Войти|Регистрация|Выйти|Имя пользователя (a-z, 0-9, _)|Пароль (не менее 6 символов)|Для поиска сначала войдите в Профиль|Никого не найдено|Показывать мои контакты всем|Ошибка: {0}|Письмо для подтверждения отправлено на email|Контакты скрыты|Лучшие сегодня (дистанция)|Лучшие за всё время (территория)|Слишком быстро: транспорт не засчитывается|Показывать мои территории другим|{0} забрал(а) у вас {1}|Ок|Осталось {0} дн.|Тип карты|Обычная|Спутник|Тёмная|Захвачено территорий сегодня|Захвачено сегодня (площадь)|Только мои территории|Территории {0}|Показать на карте|дн. подряд|Чтобы сохранить серию, пройдите сегодня ещё {0}|Чтобы начать серию, проходите минимум 1 км в день|Цель на сегодня выполнена|Время|Поделиться|Создано Zokki|Итоги пробежки',
+en:'Start|Stop|Searching for GPS…|Low GPS accuracy ({0} m)|Accuracy: {0} m|GPS error: {0}|No GPS support|Path crossed! +{0}|Loop closed! +{0}|Test: virtual run…|Delete all territories and history?|Map|Search|Activity|Achievements|Calories|Steps|Distance|kg|cm|Enter|Today|Total|Zones|Area|Rank|Soon|Full name|Region (city, state)|Phone|Email|Instagram|Team, group, clan — soon|This info is only visible to you for now|Find a player…|Menu|Language|Theme|Auto|Dark|Light|Goals|Calories (kcal)|Steps|Height (cm)|Weight (kg)|Test mode|Delete data|Install|About|Soon: sign-in, friends, privacy|m²|km²|m|km|Profile|since|Sign in|Sign up|Sign out|Username (a-z, 0-9, _)|Password (6+ characters)|Sign in on the Profile screen to search|No players found|Show my contacts to everyone|Error: {0}|Confirmation email sent|Contacts are private|Top today (distance)|Top overall (territory)|Too fast: vehicles are not counted|Show my territories to others|{0} took {1} from you|OK|{0} days left|Map type|Standard|Satellite|Dark|Zones claimed today|Area claimed today|Only my territories|{0}’s territories|Show on map|day streak|Cover {0} more today to keep your streak|Go at least 1 km a day to start a streak|Today’s goal done|Time|Share|Made by Zokki|Run summary'};
 for(var l in T){var a=T[l].split('|'),o={};K.forEach(function(k,i){o[k]=a[i]});T[l]=o}
 var $=function(i){return document.getElementById(i)},R=6371000;
 function ld(k,d){try{var v=JSON.parse(localStorage.getItem(k));return v==null?d:v}catch(e){return d}}
@@ -223,7 +285,7 @@ function dk(d){return d.getFullYear()+'-'+('0'+(d.getMonth()+1)).slice(-2)+'-'+(
 var S={pts:[],terr:ld('hudud:v1',[]),wid:null,sim:null,cur:null,follow:true},D=ld('hudud:d',{}),FIRST=ld('hudud:first',null),wk=0,sel=(new Date().getDay()+6)%7,hasLang=!!ld('hudud:lang',null);
 if(!FIRST){FIRST=dk(new Date());sv('hudud:first',FIRST)}
 function t(k,a){return T[P.lang][k].replace('{0}',a)}
-var AB={"uz": "<b>Hudud: yugurib yoki yurib hudud egallang! 🏃</b><br>Xaritada yo‘l bosib, halqa yoping va o‘sha maydon sizniki bo‘ladi. Hududingizni kengaytiring, reytingda ko‘tariling va do‘stlaringiz bilan bellashing.\n<h4>Qanday o‘ynaladi</h4><ul><li>▶️ <b>Boshlash</b> tugmasini bosing va yuring yoki yuguring.</li><li>🔄 O‘z yo‘lingizni kesib o‘ting yoki boshlang‘ich nuqtaga qaytib keling: halqa yopiladi va ichidagi maydon sizniki bo‘ladi.</li><li>📏 Halqa kamida 100 m uzunlikda bo‘lsin. Boshlang‘ich nuqtaga 25 m dan yaqin kelganda u yopiladi.</li><li>⏳ Hudud 30 kun sizniki bo‘lib turadi. Bosganingizda necha kun qolgani ko‘rinadi. Uni qayta egallab yangilashingiz mumkin.</li><li>⚔️ Boshqa o‘yinchining hududini kesib o‘tsangiz, kesishgan qismi sizniki bo‘ladi, unga esa xabar boradi.</li></ul>\n<h4>Adolatli o‘yin uchun</h4><ul><li>🚗 Soatiga 20 km dan tez harakat (mashina, velosiped) hisobga olinmaydi.</li><li>📡 GPS aniqligi past bo‘lsa, nuqta qabul qilinmaydi.</li></ul>\n<h4>Maxfiylik</h4><ul><li>🔒 Yurgan yo‘lingiz serverga yuborilmaydi, faqat yopilgan hudud shakli saqlanadi.</li><li>🙈 Hududingizni boshqalardan yashirish mumkin: menyudagi ulashish belgisini o‘chirib qo‘ying.</li><li>📞 Telefon, email va Instagram faqat siz “ommaga ochiq” belgisini qo‘ysangiz ko‘rinadi.</li></ul>\n<h4>Xavfsizlik</h4>⚠️ Yo‘lda, transport yaqinida va qorong‘uda ehtiyot bo‘ling, telefonga emas, atrofga qarang.\n<h4>Xarita</h4>© OpenStreetMap\n<h4>Aloqa</h4>Xato yoki taklif bo‘lsa yozing:<br>✉️ <a href=\"mailto:niyozaliyevzokirjon@gmail.com\">niyozaliyevzokirjon@gmail.com</a><br>✈️ Telegram: <a href=\"https://t.me/Zokki_93\" target=\"_blank\" rel=\"noopener\">@Zokki_93</a>\n<p style=\"color:var(--mu)\">Hudud · v2.0</p>", "ru": "<b>Hudud: захватывайте территории бегом и ходьбой! 🏃</b><br>Проходите путь по карте и замыкайте круг: площадь внутри станет вашей. Расширяйте территорию, поднимайтесь в рейтинге и соревнуйтесь с друзьями.\n<h4>Как играть</h4><ul><li>▶️ Нажмите <b>Старт</b> и идите или бегите.</li><li>🔄 Пересеките свой путь или вернитесь к начальной точке: круг замкнётся, и площадь внутри станет вашей.</li><li>📏 Длина круга не менее 100 м. Он замыкается, когда вы подходите к начальной точке ближе чем на 25 м.</li><li>⏳ Территория остаётся вашей 30 дней. При нажатии видно, сколько дней осталось. Её можно обновить, захватив заново.</li><li>⚔️ Если вы пересечёте территорию другого игрока, пересечённая часть станет вашей, а ему придёт уведомление.</li></ul>\n<h4>Честная игра</h4><ul><li>🚗 Движение быстрее 20 км/ч (авто, велосипед) не засчитывается.</li><li>📡 При низкой точности GPS точка не принимается.</li></ul>\n<h4>Конфиденциальность</h4><ul><li>🔒 Ваш маршрут не отправляется на сервер, сохраняется только форма замкнутой территории.</li><li>🙈 Территорию можно скрыть от других: отключите отметку «делиться» в меню.</li><li>📞 Телефон, email и Instagram видны только если вы отметили «публично».</li></ul>\n<h4>Безопасность</h4>⚠️ Будьте осторожны на дороге, рядом с транспортом и в темноте, смотрите по сторонам, а не в телефон.\n<h4>Карта</h4>© OpenStreetMap\n<h4>Контакты</h4>Об ошибках и предложениях пишите:<br>✉️ <a href=\"mailto:niyozaliyevzokirjon@gmail.com\">niyozaliyevzokirjon@gmail.com</a><br>✈️ Telegram: <a href=\"https://t.me/Zokki_93\" target=\"_blank\" rel=\"noopener\">@Zokki_93</a>\n<p style=\"color:var(--mu)\">Hudud · v2.0</p>", "en": "<b>Hudud: claim territory by running or walking! 🏃</b><br>Move along the map and close a loop: the area inside becomes yours. Expand your territory, climb the rankings and compete with friends.\n<h4>How to play</h4><ul><li>▶️ Tap <b>Start</b> and walk or run.</li><li>🔄 Cross your own path or return to your starting point: the loop closes and the area inside becomes yours.</li><li>📏 A loop must be at least 100 m long. It closes when you come within 25 m of the start.</li><li>⏳ A territory stays yours for 30 days. Tap it to see how many days are left. You can refresh it by claiming it again.</li><li>⚔️ If you cross another player's territory, the overlapping part becomes yours and they get a notification.</li></ul>\n<h4>Fair play</h4><ul><li>🚗 Movement faster than 20 km/h (car, bike) doesn't count.</li><li>📡 Points are rejected when GPS accuracy is low.</li></ul>\n<h4>Privacy</h4><ul><li>🔒 Your route is not sent to the server, only the shape of the closed territory is saved.</li><li>🙈 You can hide your territory from others: turn off the share option in the menu.</li><li>📞 Phone, email and Instagram are visible only if you tick “public”.</li></ul>\n<h4>Safety</h4>⚠️ Be careful near roads, traffic and in the dark. Watch your surroundings, not your phone.\n<h4>Map</h4>© OpenStreetMap\n<h4>Contact</h4>Bugs or suggestions:<br>✉️ <a href=\"mailto:niyozaliyevzokirjon@gmail.com\">niyozaliyevzokirjon@gmail.com</a><br>✈️ Telegram: <a href=\"https://t.me/Zokki_93\" target=\"_blank\" rel=\"noopener\">@Zokki_93</a>\n<p style=\"color:var(--mu)\">Hudud · v2.0</p>"};function aboutHtml(){return AB[P.lang]||AB.uz}
+
 function rad(d){return d*Math.PI/180}
 function dist(a,b){var dl=rad(b[0]-a[0]),dn=rad(b[1]-a[1]),x=Math.sin(dl/2)*Math.sin(dl/2)+Math.cos(rad(a[0]))*Math.cos(rad(b[0]))*Math.sin(dn/2)*Math.sin(dn/2);return 2*R*Math.asin(Math.sqrt(x))}
 function area(r){var o=r[0],q=r.map(function(p){return[(p[1]-o[1])*Math.cos(rad(o[0]))*111320,(p[0]-o[0])*110540]}),s=0;for(var i=0;i<q.length;i++){var a=q[i],b=q[(i+1)%q.length];s+=a[0]*b[1]-b[0]*a[1]}return Math.abs(s)/2}
@@ -232,6 +294,113 @@ function fa(m){return m>=1e6?(m/1e6).toFixed(2)+' '+t('uha'):String(Math.round(m
 function fd(m){return m>=1000?(m/1000).toFixed(2)+' '+t('ukm'):Math.round(m)+' '+t('um')}
 function seg(a,b,c,d){var o=a,Q=function(p){return[(p[1]-o[1])*Math.cos(rad(o[0]))*111320,(p[0]-o[0])*110540]},A=Q(a),B=Q(b),C=Q(c),E=Q(d),r=[B[0]-A[0],B[1]-A[1]],s=[E[0]-C[0],E[1]-C[1]],n=r[0]*s[1]-r[1]*s[0];if(Math.abs(n)<1e-9)return null;var u=((C[0]-A[0])*s[1]-(C[1]-A[1])*s[0])/n,v=((C[0]-A[0])*r[1]-(C[1]-A[1])*r[0])/n;if(u<0||u>1||v<0||v>1)return null;return[a[0]+u*(b[0]-a[0]),a[1]+u*(b[1]-a[1])]}
 function msg(s){var m=$('msg');m.textContent=s;m.style.display=s?'block':'none';clearTimeout(msg.h);msg.h=setTimeout(function(){m.style.display='none'},5000)}
+
+/* ===== v3 ===== */
+var XL=[],RS=null,FM={m:null,id:null,nm:''},STK_M=1000,ZP='M22.24 43Q21.96 43 21.96 42.47Q21.96 41.94 22.21 41.66L36.8 22.79Q36.86 22.72 36.86 22.6Q36.86 22.48 36.55 22.48H27.08Q25.78 22.48 24.97 23.37Q24.69 23.67 24.56 24.05Q24.42 24.43 24.25 25.35Q24.07 26.27 24 26.34Q23.94 26.41 23.71 26.41Q23.49 26.41 23.43 26.32L23.66 21.53Q23.66 21 24.02 21H40.96Q41.21 21 41.21 21.5Q41.21 22 41.01 22.3L26.98 40.44Q26.94 40.52 26.8 40.71Q26.67 40.89 26.67 41.02Q26.67 41.44 27.39 41.44H38.39Q39.14 41.44 39.9 40.81Q40.67 40.18 41 39.11Q41.34 38.05 41.46 36.56Q41.51 36.32 41.78 36.32Q42.04 36.32 42.04 36.51V37.24L41.71 42.08Q41.7 42.25 41.7 42.41Q41.7 43 41.26 43Z';
+function xfin(){var a=XL;XL=[];a.forEach(function(f){try{f()}catch(e){}})}
+function rcOf(f){if(!f)return null;var r=f.getBoundingClientRect?f.getBoundingClientRect():f;return r&&r.width>0&&r.height>0?{left:r.left,top:r.top,width:r.width,height:r.height}:null}
+function noAnim(){try{return matchMedia('(prefers-reduced-motion: reduce)').matches}catch(e){return false}}
+function xA(T,kf,dur,ease,done,extra){var once=false,an=null,ex=null,fin=function(){if(once)return;once=true;try{if(an)an.cancel()}catch(e){}try{if(ex)ex.cancel()}catch(e){}T.style.transformOrigin='';if(done)done()};
+ try{an=T.animate(kf,{duration:dur,easing:ease,fill:'both'});if(extra)ex=extra.animate([{opacity:1},{opacity:0,offset:.4},{opacity:0}],{duration:dur,easing:'linear',fill:'both'});an.onfinish=fin;XL.push(fin)}catch(e){fin()}}
+function xOr(T,r){var tr=T.getBoundingClientRect();T.style.transformOrigin=(r.left+r.width/2-tr.left)+'px '+(r.top+r.height/2-tr.top)+'px';return tr}
+function xExp(T,from,done,old){var r=rcOf(from);if(!r||!T.animate||noAnim()){if(done)done();return}var tr=xOr(T,r);if(!tr.width){T.style.transformOrigin='';if(done)done();return}
+ xA(T,[{transform:'scale(.18)',opacity:0},{opacity:1,offset:.45},{transform:'scale(1)',opacity:1}],300,'cubic-bezier(.2,.8,.2,1)',done,old)}
+function xCol(T,from,done){var r=rcOf(from);if(!r||!T.animate||noAnim()){if(done)done();return}var tr=xOr(T,r);if(!tr.width){T.style.transformOrigin='';if(done)done();return}
+ xA(T,[{transform:'scale(1)',opacity:1},{transform:'scale(.18)',opacity:0}],220,'cubic-bezier(.4,0,1,1)',done)}
+function ovOpen(id,from){var T=$(id);xfin();T._o=rcOf(from);T.scrollTop=0;T.style.display='block';if(T._o)xExp(T,T._o)}
+function ovClose(id,cb){var T=$(id),r=T._o;xfin();if(T.style.display==='none'){if(cb)cb();return}if(!r){T.style.display='none';if(cb)cb();return}xCol(T,r,function(){T.style.display='none';if(cb)cb()})}
+function ptRect(ev){var o=ev&&ev.originalEvent;if(!o)return null;var p=(o.changedTouches&&o.changedTouches[0])||o,x=p.clientX,y=p.clientY;return(x==null||isNaN(x))?null:{left:x-22,top:y-22,width:44,height:44}}
+function go(n,from){xfin();var nw=$('s'+n),old=document.querySelector('.scr.on');
+ document.querySelectorAll('#nav button').forEach(function(b){b.classList.toggle('on',b.dataset.n===n)});
+ var r=(old&&old!==nw)?rcOf(from):null,anim=!!(r&&nw.animate&&!noAnim());
+ if(!anim){document.querySelectorAll('.scr').forEach(function(e){e.classList.remove('on')});nw.classList.add('on')}
+ else{nw.style.zIndex=5;nw.classList.add('on')}
+ if(n==='Map'){map.invalidateSize();setTimeout(function(){map.invalidateSize()},50)}if(n==='Act')rAct();if(n==='Ach')rAch();if(n==='Prof')rProf();if(n==='Search')doSearch();
+ if(anim)xExp(nw,r,function(){document.querySelectorAll('.scr').forEach(function(e){if(e!==nw)e.classList.remove('on')});nw.style.zIndex=''},old)}
+/* focus mode */
+function fmUpd(){var on=!!FM.m;$('bMine').classList.toggle('on',FM.m==='mine');$('fchip').style.display=on?'flex':'none';$('sMap').classList.toggle('fm',on);if(on)$('fchipT').textContent=FM.m==='mine'?t('fmine'):t('fof','@'+FM.nm)}
+function fmSet(m,id,nm){FM={m:m||null,id:id||null,nm:nm||''};fmUpd();draw();loadOthers()}
+$('bMine').onclick=function(){fmSet(FM.m==='mine'?null:'mine')};$('fchipX').onclick=function(){fmSet(null)};
+/* streak */
+function flame(sz,off){return '<svg width="'+sz+'" height="'+sz+'" viewBox="0 0 24 24" style="flex:none" aria-hidden="true"><path d="M12 12c2-2.96 0-7-1-8 0 3.038-1.773 4.741-3 6-1.226 1.26-2 3.24-2 5a6 6 0 1 0 12 0c0-1.532-1.056-3.94-2-5-1.786 3-2.791 3-4 2z" '+(off?'fill="none" stroke="var(--mu)"':'fill="url(#flG)" stroke="url(#flG)"')+' stroke-width="1.6" stroke-linejoin="round"/></svg>'}
+function strk(){var d=D[dk(new Date())]||0,td=d>=STK_M,n=td?1:0;for(var i=1;i<400;i++){var x=new Date();x.setDate(x.getDate()-i);if((D[dk(x)]||0)>=STK_M)n++;else break}return{n:n,td:td,m:d}}
+function rStk(){var el=$('stk');if(!el)return;var s=strk(),loc={uz:'uz-Latn',ru:'ru',en:'en'}[P.lang],dots='';
+ for(var i=6;i>=0;i--){var x=new Date();x.setDate(x.getDate()-i);var on=(D[dk(x)]||0)>=STK_M;dots+='<div class="sdy'+(i===0?' td':'')+'"><i class="'+(on?'on':'')+'"></i>'+x.toLocaleDateString(loc,{weekday:'narrow'})+'</div>'}
+ var hint=s.td?t('streakDone'):(s.n?t('streakHint',fd(STK_M-s.m)):t('streakStart'));
+ el.innerHTML='<div class="stk">'+flame(46,!s.n)+'<div><div class="sn">'+s.n+'</div><div class="sl">'+t('streakL')+'</div></div></div><div class="sd">'+dots+'</div><p class="sh2">'+hint+'</p>'}
+function pstUpd(){var e=$('pst');if(!e)return;var s=strk();e.innerHTML=s.n?flame(18)+'<b>'+s.n+'</b> '+t('streakL'):''}
+/* closing effect */
+function fxClose(ring,ar){try{
+ var poly=L.polygon(ring,{color:'#ffffff',weight:7,fillColor:'#9be15d',fillOpacity:.75,interactive:false}).addTo(map),t0=Date.now();
+ var iv=setInterval(function(){var k=Math.min(1,(Date.now()-t0)/1300),e=1-Math.pow(1-k,2);poly.setStyle({weight:7-5*e,fillOpacity:.75-.4*e,color:k<.45?'#ffffff':'#9be15d'});if(k>=1){clearInterval(iv);map.removeLayer(poly)}},40);
+ var la=0,lo=0;ring.forEach(function(q){la+=q[0];lo+=q[1]});la/=ring.length;lo/=ring.length;
+ var pt=map.latLngToContainerPoint([la,lo]),el=document.createElement('div');el.className='fxt';el.textContent='+'+fa(ar);el.style.left=pt.x+'px';el.style.top=pt.y+'px';$('sMap').appendChild(el);setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el)},1800);
+ try{if(navigator.vibrate)navigator.vibrate([40,40,90])}catch(e){}
+}catch(e){}}
+/* run summary + share card */
+function newRS(){return{t0:Date.now(),m:0,ter:[],paths:[],cur:[]}}
+function endRun(){var r=RS;RS=null;if(!r)return;if(r.cur.length>1)r.paths.push(r.cur);r.t1=Date.now();if(r.m>=100||r.ter.length)showShare(r)}
+var MN={uz:['yanvar','fevral','mart','aprel','may','iyun','iyul','avgust','sentabr','oktabr','noyabr','dekabr'],ru:['января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+function fdate(d){var m=(MN[P.lang]||MN.uz)[d.getMonth()];return P.lang==='en'?m+' '+d.getDate()+', '+d.getFullYear():d.getDate()+' '+m+' '+d.getFullYear()}
+function ftm(ms){var s=Math.round(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60),ss=s%60;return(h?h+':'+('0'+m).slice(-2):m)+':'+('0'+ss).slice(-2)}
+function rrect(x,a,b,w,h,r){x.beginPath();x.moveTo(a+r,b);x.arcTo(a+w,b,a+w,b+h,r);x.arcTo(a+w,b+h,a,b+h,r);x.arcTo(a,b+h,a,b,r);x.arcTo(a,b,a+w,b,r);x.closePath()}
+function drawCard(r){var c=$('shc'),x=c.getContext('2d'),W=1080,H=1350,F='system-ui,-apple-system,Segoe UI,Roboto,sans-serif',loc={uz:'uz-Latn',ru:'ru',en:'en'}[P.lang];
+ x.clearRect(0,0,W,H);x.fillStyle='#0d0d12';x.fillRect(0,0,W,H);
+ var g=x.createRadialGradient(W/2,600,60,W/2,600,780);g.addColorStop(0,'rgba(61,220,132,.16)');g.addColorStop(1,'rgba(61,220,132,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
+ x.strokeStyle='rgba(255,255,255,.04)';x.lineWidth=2;for(var gx=0;gx<=W;gx+=90){x.beginPath();x.moveTo(gx,0);x.lineTo(gx,H);x.stroke()}for(var gy=0;gy<=H;gy+=90){x.beginPath();x.moveTo(0,gy);x.lineTo(W,gy);x.stroke()}
+ x.save();x.translate(60,52);x.scale(1.75,1.75);x.beginPath();[[32,3],[58,18],[58,46],[32,61],[6,46],[6,18]].forEach(function(q,i){if(i)x.lineTo(q[0],q[1]);else x.moveTo(q[0],q[1])});x.closePath();x.strokeStyle='#d9bd7a';x.lineWidth=1.5;x.lineJoin='round';x.stroke();try{x.fillStyle='#f3ead8';x.fill(new Path2D(ZP))}catch(e){}x.restore();
+ x.textBaseline='alphabetic';x.fillStyle='#d9bd7a';x.font='600 54px '+F;var xp=196;'HUDUD'.split('').forEach(function(ch){x.fillText(ch,xp,126);xp+=x.measureText(ch).width+12});
+ x.textAlign='right';x.fillStyle='#8fa095';x.font='400 30px '+F;x.fillText(fdate(new Date()),W-64,124);x.textAlign='left';
+ var un=U&&U.user_metadata&&U.user_metadata.username,nm=P.name||(un?'@'+un:'');if(nm){x.fillStyle='#e8f0ea';x.font='600 44px '+F;x.fillText(nm,64,224)}
+ var px=64,py=262,pw=952,ph=690;rrect(x,px,py,pw,ph,36);x.fillStyle='#12161b';x.fill();x.strokeStyle='rgba(255,255,255,.08)';x.lineWidth=2;x.stroke();
+ var all=[];r.ter.forEach(function(q){q.ring.forEach(function(p){all.push(p)})});r.paths.forEach(function(a){a.forEach(function(p){all.push(p)})});
+ if(all.length){x.save();rrect(x,px,py,pw,ph,36);x.clip();
+  var la0=1e9,la1=-1e9,lo0=1e9,lo1=-1e9;all.forEach(function(p){la0=Math.min(la0,p[0]);la1=Math.max(la1,p[0]);lo0=Math.min(lo0,p[1]);lo1=Math.max(lo1,p[1])});
+  var k=Math.cos(rad((la0+la1)/2)),bw=Math.max((lo1-lo0)*k,1e-6),bh=Math.max(la1-la0,1e-6),pad=80,sc=Math.min((pw-2*pad)/bw,(ph-2*pad)/bh),ox=px+pw/2-(bw*sc)/2,oy=py+ph/2-(bh*sc)/2;
+  var pr=function(p){return[ox+(p[1]-lo0)*k*sc,oy+(la1-p[0])*sc]};
+  x.lineJoin='round';x.lineCap='round';x.strokeStyle='rgba(255,146,43,.9)';x.lineWidth=5;
+  r.paths.forEach(function(a){x.beginPath();a.forEach(function(p,i){var q=pr(p);if(i)x.lineTo(q[0],q[1]);else x.moveTo(q[0],q[1])});x.stroke()});
+  x.shadowColor='#3ddc84';x.shadowBlur=26;x.fillStyle='rgba(61,220,132,.28)';x.strokeStyle='#3ddc84';x.lineWidth=6;
+  r.ter.forEach(function(q){x.beginPath();q.ring.forEach(function(p,i){var o=pr(p);if(i)x.lineTo(o[0],o[1]);else x.moveTo(o[0],o[1])});x.closePath();x.fill();x.stroke()});
+  x.shadowBlur=0;x.restore()}
+ var ar=r.ter.reduce(function(s,q){return s+q.area},0),cols=[[fd(r.m),t('dist')],[ftm(r.t1-r.t0),t('time')],[r.ter.length?fa(ar):'—',t('tarea')]];
+ x.textAlign='center';cols.forEach(function(q,i){var cx=180+i*360;x.fillStyle='#e8f0ea';var fs=70;x.font='700 '+fs+'px '+F;while(x.measureText(q[0]).width>320&&fs>36){fs-=2;x.font='700 '+fs+'px '+F}x.fillText(q[0],cx,1068);x.fillStyle='#8fa095';x.font='400 30px '+F;x.fillText(q[1],cx,1118)});
+ x.strokeStyle='rgba(217,189,122,.35)';x.lineWidth=2;x.beginPath();x.moveTo(64,1200);x.lineTo(W-64,1200);x.stroke();
+ x.fillStyle='#d9bd7a';x.font='400 32px '+F;x.fillText(t('by'),W/2,1262);x.textAlign='left'}
+function showShare(r){try{drawCard(r)}catch(e){return}$('shT').textContent=t('shTitle');$('shb').textContent=t('shbtn');$('shx2').textContent=t('ok');$('shr').style.display='flex'}
+$('shx2').onclick=function(){$('shr').style.display='none'};
+$('shb').onclick=function(){$('shc').toBlob(function(b){if(!b)return;var f=null;try{f=new File([b],'hudud.png',{type:'image/png'})}catch(e){}
+ if(f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'Hudud'}).catch(function(){})}
+ else{var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='hudud.png';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},2000)}},'image/png')};
+/* about */
+var AB2={
+uz:{i:'<b>Hudud: yugurib yoki yurib hudud egallang! 🏃</b><br>Xaritada yo‘l bosib, halqa yoping va o‘sha maydon sizniki bo‘ladi. Hududingizni kengaytiring, reytingda ko‘tariling va do‘stlaringiz bilan bellashing.',c:'Aloqa',cs:'Xato yoki taklif bo‘lsa yozing:',sec:[
+['Qanday o‘ynaladi',[['▶️','<b>Boshlash</b> tugmasini bosing va yuring yoki yuguring.'],['🔄','O‘z yo‘lingizni kesib o‘ting yoki boshlang‘ich nuqtaga qaytib keling: halqa yopiladi va ichidagi maydon sizniki bo‘ladi.'],['📏','Halqa kamida 100 m uzunlikda bo‘lsin. Boshlang‘ich nuqtaga 25 m dan yaqin kelganda u yopiladi.'],['⏳','Hudud 30 kun sizniki bo‘lib turadi. Bosganingizda necha kun qolgani ko‘rinadi. Uni qayta egallab yangilashingiz mumkin.'],['⚔️','Boshqa o‘yinchining hududini kesib o‘tsangiz, kesishgan qismi sizniki bo‘ladi, unga esa xabar boradi.']]],
+['Imkoniyatlar',[['🔥','Kuniga kamida 1 km yursangiz, ketma-ket kunlar seriyasi oshadi. U Yutuqlar va Profil sahifasida ko‘rinadi.'],['🔔','Qo‘ng‘iroqcha hududingiz kesilgani va muddati tugayotgani haqida xabar beradi.'],['🗺️','Xaritadagi olti burchakli tugma faqat o‘z hududlaringizni ko‘rsatadi.'],['👤','Boshqa o‘yinchi hududini bossangiz, uning profili va statistikasi ochiladi, hududlarini xaritada alohida ko‘rish mumkin.'],['📤','Yugurish tugagach, natijani rasm qilib ulashing.']]],
+['Adolatli o‘yin',[['🚗','Soatiga 20 km dan tez harakat (mashina, velosiped) hisobga olinmaydi.'],['📡','GPS aniqligi past bo‘lsa, nuqta qabul qilinmaydi.']]],
+['Maxfiylik',[['🔒','Yurgan yo‘lingiz serverga yuborilmaydi, faqat yopilgan hudud shakli saqlanadi.'],['🙈','Hududingizni boshqalardan yashirish mumkin: menyudagi ulashish belgisini o‘chirib qo‘ying.'],['📞','Telefon, email va Instagram faqat siz “ommaga ochiq” belgisini qo‘ysangiz ko‘rinadi.']]],
+['Xavfsizlik',[['⚠️','Yo‘lda, transport yaqinida va qorong‘uda ehtiyot bo‘ling, telefonga emas, atrofga qarang.']]],
+['Xarita',[['🗺️','© OpenStreetMap, Esri']]]]},
+ru:{i:'<b>Hudud: захватывайте территории бегом и ходьбой! 🏃</b><br>Проходите путь по карте и замыкайте круг: площадь внутри станет вашей. Расширяйте территорию, поднимайтесь в рейтинге и соревнуйтесь с друзьями.',c:'Контакты',cs:'Об ошибках и предложениях пишите:',sec:[
+['Как играть',[['▶️','Нажмите <b>Старт</b> и идите или бегите.'],['🔄','Пересеките свой путь или вернитесь к начальной точке: круг замкнётся, и площадь внутри станет вашей.'],['📏','Длина круга не менее 100 м. Он замыкается, когда вы подходите к начальной точке ближе чем на 25 м.'],['⏳','Территория остаётся вашей 30 дней. При нажатии видно, сколько дней осталось. Её можно обновить, захватив заново.'],['⚔️','Если вы пересечёте территорию другого игрока, пересечённая часть станет вашей, а ему придёт уведомление.']]],
+['Возможности',[['🔥','Если проходить не менее 1 км в день, растёт серия дней подряд. Она видна в Достижениях и в Профиле.'],['🔔','Колокольчик сообщает, что вашу территорию пересекли или что срок скоро истекает.'],['🗺️','Шестиугольная кнопка на карте показывает только ваши территории.'],['👤','Нажмите на территорию другого игрока: откроется его профиль и статистика, а территории можно выделить на карте.'],['📤','После забега поделитесь результатом в виде картинки.']]],
+['Честная игра',[['🚗','Движение быстрее 20 км/ч (авто, велосипед) не засчитывается.'],['📡','При низкой точности GPS точка не принимается.']]],
+['Конфиденциальность',[['🔒','Ваш маршрут не отправляется на сервер, сохраняется только форма замкнутой территории.'],['🙈','Территорию можно скрыть от других: отключите отметку «делиться» в меню.'],['📞','Телефон, email и Instagram видны только если вы отметили «публично».']]],
+['Безопасность',[['⚠️','Будьте осторожны на дороге, рядом с транспортом и в темноте, смотрите по сторонам, а не в телефон.']]],
+['Карта',[['🗺️','© OpenStreetMap, Esri']]]]},
+en:{i:'<b>Hudud: claim territory by running or walking! 🏃</b><br>Move along the map and close a loop: the area inside becomes yours. Expand your territory, climb the rankings and compete with friends.',c:'Contact',cs:'Bugs or suggestions:',sec:[
+['How to play',[['▶️','Tap <b>Start</b> and walk or run.'],['🔄','Cross your own path or return to your starting point: the loop closes and the area inside becomes yours.'],['📏','A loop must be at least 100 m long. It closes when you come within 25 m of the start.'],['⏳','A territory stays yours for 30 days. Tap it to see how many days are left. You can refresh it by claiming it again.'],['⚔️','If you cross another player’s territory, the overlapping part becomes yours and they get a notification.']]],
+['Features',[['🔥','Cover at least 1 km a day to grow your day streak. It shows on the Achievements and Profile screens.'],['🔔','The bell tells you when your territory is crossed or about to expire.'],['🗺️','The hexagon button on the map shows only your own territories.'],['👤','Tap another player’s territory to open their profile and stats, and highlight their territories on the map.'],['📤','After a run, share your result as a picture.']]],
+['Fair play',[['🚗','Movement faster than 20 km/h (car, bike) doesn’t count.'],['📡','Points are rejected when GPS accuracy is low.']]],
+['Privacy',[['🔒','Your route is not sent to the server, only the shape of the closed territory is saved.'],['🙈','You can hide your territory from others: turn off the share option in the menu.'],['📞','Phone, email and Instagram are visible only if you tick “public”.']]],
+['Safety',[['⚠️','Be careful near roads, traffic and in the dark. Watch your surroundings, not your phone.']]],
+['Map',[['🗺️','© OpenStreetMap, Esri']]]]}};
+function aboutRender(){var a=AB2[P.lang]||AB2.uz,h='<div class="abh"><img src="icon-192.png" alt=""><div><b>Hudud</b><small>v3.0</small></div></div><div class="card abi">'+a.i+'</div>';
+ a.sec.forEach(function(s){h+='<div class="card abc"><h3>'+s[0]+'</h3>'+s[1].map(function(r){return '<div class="abr"><span>'+r[0]+'</span><div>'+r[1]+'</div></div>'}).join('')+'</div>'});
+ h+='<div class="card abc"><h3>'+a.c+'</h3><div class="abr" style="border:0;padding-bottom:2px"><div>'+a.cs+'</div></div><a class="abl ab-m" href="mailto:niyozaliyevzokirjon@gmail.com">niyozaliyevzokirjon@gmail.com</a><a class="abl ab-t" href="https://t.me/Zokki_93" target="_blank" rel="noopener">Telegram: @Zokki_93</a></div>';
+ h+='<div class="abf"><div class="abz"><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><polygon points="32,3 58,18 58,46 32,61 6,46 6,18" fill="none" stroke="#d9bd7a" stroke-width="1.6" stroke-linejoin="round"/><path d="'+ZP+'" fill="#f3ead8"/></svg></div><b>'+t('by')+'</b>Hudud · v3.0</div>';
+ $('aboT').textContent=t('about');$('aboB').innerHTML=h}
+$('mA').onclick=function(){ovOpen('abo',this)};$('abx').onclick=function(){ovClose('abo')};
 
 var map=L.map('map',{zoomControl:false}).setView([40.3569,71.2842],14);
 var TL=null,TS={std:['https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap'}],sat:['https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles &copy; Esri'}],dark:['https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'dk',attribution:'&copy; OpenStreetMap'}]};
@@ -243,11 +412,11 @@ var gT=L.layerGroup().addTo(map),trail=L.polyline([],{color:'#ff6a1a',weight:5})
 me=L.marker([0,0],{icon:L.divIcon({className:'',html:'<div style="width:40px;height:40px;transition:transform .35s linear"><svg viewBox="0 0 40 40" width="40" height="40" style="overflow:visible"><path d="M20 4 L32 34 L20 27 L8 34 Z" fill="none" stroke="rgba(255,255,255,.9)" stroke-width="5.8" stroke-linejoin="round"/><path d="M20 4 L32 34 L20 27 L8 34 Z" fill="none" stroke="#0f8a45" stroke-width="2.8" stroke-linejoin="round"/></svg></div>',iconSize:[40,40],iconAnchor:[20,20]}),interactive:false,keyboard:false,zIndexOffset:1000}),acc=L.circle([0,0],{radius:0,color:'#3ddc84',weight:1,fillOpacity:.1}),
 sM=L.circleMarker([0,0],{radius:6,color:'#ff6a1a',fillColor:'#ff6a1a',fillOpacity:1});
 map.on('dragstart',function(){S.follow=false});
-function draw(){gT.clearLayers();S.terr.forEach(function(x){if(U&&x.c)return;L.polygon(x.ring,{color:'#3ddc84',weight:2,fillColor:'#3ddc84',fillOpacity:.35}).addTo(gT)});trailSet();
+function draw(){gT.clearLayers();S.terr.forEach(function(x){if(U&&x.c)return;L.polygon(x.ring,FM.m==='player'?{color:'#3ddc84',weight:1,opacity:.35,fillColor:'#3ddc84',fillOpacity:.06,interactive:false}:{color:'#3ddc84',weight:2,fillColor:'#3ddc84',fillOpacity:.35}).addTo(gT)});trailSet();
  if(S.pts.length){sM.setLatLng(S.pts[0]);if(!map.hasLayer(sM))sM.addTo(map)}else if(map.hasLayer(sM))map.removeLayer(sM);
  var run=S.wid!=null||S.sim;$('pill').style.display=run?'block':'none';$('pill').textContent=fd((S.segs||[]).reduce(function(a,g){return a+plen(g)},0)+plen(S.pts))}
 function btn(){$('bGo').textContent=t(S.wid!=null||S.sim?'stop':'start')}
-function brk(){if(S.pts.length>=2)S.segs=(S.segs||[]).concat([S.pts]).slice(-50);S.pts=[]}
+function brk(){if(S.pts.length>=2)S.segs=(S.segs||[]).concat([S.pts]).slice(-50);S.pts=[];if(RS){if(RS.cur.length>1)RS.paths.push(RS.cur);RS.cur=[]}}
 function rearPt(p){var h=(S.hd||0)*Math.PI/180,q=map.latLngToContainerPoint(p);return map.containerPointToLatLng(L.point(q.x-Math.sin(h)*8,q.y+Math.cos(h)*8))}
 function trailSet(){var sg=(S.segs||[]).concat([S.pts]);try{if(S.pts.length&&S.cur&&map.hasLayer(me)&&(S.wid!=null||S.sim)){var a=map.latLngToContainerPoint(S.pts[S.pts.length-1]),c=map.latLngToContainerPoint(S.cur);if(a.distanceTo(c)<25){var ls=S.pts.slice(0,-1);ls.push(rearPt(S.cur));sg=(S.segs||[]).concat([ls])}}}catch(e){}trail.setLatLngs(sg)}
 map.on('zoomend',trailSet);
@@ -262,26 +431,23 @@ function onPos(lat,lon,ac,sm,sp,hd){var p=[lat,lon],nh=null;if(hd!=null&&isFinit
   if(v>5.56){brk();msg(t('tooFast'));draw();return}
   if(dt>10){brk();l=null}}
  var add=!l||dist(l,p)>=5;
- if(add){S.pts.push(p);S.lt=now;if(l){var k=dk(new Date());D[k]=(D[k]||0)+dist(l,p);sv('hudud:d',D);schedStats()}}
+ if(add){S.pts.push(p);S.lt=now;if(RS)RS.cur.push(p);if(l){var k=dk(new Date()),dm=dist(l,p);D[k]=(D[k]||0)+dm;if(RS)RS.m+=dm;sv('hudud:d',D);schedStats()}}
  n=S.pts.length;
  if(add&&n>=4){var a1=S.pts[n-2];for(var i=n-4;i>=0&&!cl;i--){var X=seg(a1,p,S.pts[i],S.pts[i+1]);if(X){var rg=[X].concat(S.pts.slice(i+1,n-1)),ar=area(rg);
-  if(rg.length>=3&&plen(rg)>=40&&ar>=50){S.terr.push({ring:rg,area:ar,t:Date.now()});sv('hudud:v1',S.terr);claimPending();msg(t('cross',fa(ar)));S.pts=S.pts.slice(0,i+1).concat([X,p]);cl=true}}}}
- if(!cl&&S.pts.length>=8&&plen(S.pts)>=100&&dist(S.pts[0],p)<=25){var ring=S.pts.slice(),a=area(ring);S.terr.push({ring:ring,area:a,t:Date.now()});sv('hudud:v1',S.terr);claimPending();msg(t('closed',fa(a)));S.pts=[p]}
+  if(rg.length>=3&&plen(rg)>=40&&ar>=50){S.terr.push({ring:rg,area:ar,t:Date.now()});sv('hudud:v1',S.terr);claimPending();msg(t('cross',fa(ar)));if(RS)RS.ter.push({ring:rg,area:ar});fxClose(rg,ar);S.pts=S.pts.slice(0,i+1).concat([X,p]);cl=true}}}}
+ if(!cl&&S.pts.length>=8&&plen(S.pts)>=100&&dist(S.pts[0],p)<=25){var ring=S.pts.slice(),a=area(ring);S.terr.push({ring:ring,area:a,t:Date.now()});sv('hudud:v1',S.terr);claimPending();msg(t('closed',fa(a)));if(RS)RS.ter.push({ring:ring,area:a});fxClose(ring,a);S.pts=[p]}
  draw()}
-function stop(){if(S.wid!=null){navigator.geolocation.clearWatch(S.wid);S.wid=null}if(S.sim){clearInterval(S.sim);S.sim=null}wl(false);S.pts=[];S.segs=[];btn();draw()}
-function start(){if(S.wid!=null||S.sim)return stop();if(!navigator.geolocation){msg(t('noGps'));return}S.pts=[];S.segs=[];S.follow=true;msg(t('searching'));
+function stop(){if(S.wid!=null){navigator.geolocation.clearWatch(S.wid);S.wid=null}if(S.sim){clearInterval(S.sim);S.sim=null}wl(false);endRun();S.pts=[];S.segs=[];btn();draw()}
+function start(){if(S.wid!=null||S.sim)return stop();if(!navigator.geolocation){msg(t('noGps'));return}S.pts=[];S.segs=[];S.follow=true;RS=newRS();msg(t('searching'));
  S.wid=navigator.geolocation.watchPosition(function(e){onPos(e.coords.latitude,e.coords.longitude,e.coords.accuracy,0,e.coords.speed,e.coords.heading)},function(er){msg(t('gpsErr',er.message));stop()},{enableHighAccuracy:true,maximumAge:1000,timeout:20000});btn();wl(true)}
-function sim(){if(S.sim||S.wid!=null)return stop();$('menu').style.display='none';go('Map');var b=S.cur||[40.3569,71.2842],n=0,off=S.terr.length*0.0012;S.pts=[];S.segs=[];S.follow=true;msg(t('simMsg'));
- S.sim=setInterval(function(){var a=n/36*2*Math.PI;onPos(b[0]+off+0.0006*Math.sin(a),b[1]+0.00078*(Math.cos(a)-1),5,1);n++;if(n>38){clearInterval(S.sim);S.sim=null;btn();draw()}},250);btn()}
+function sim(){if(S.sim||S.wid!=null)return stop();$('menu').style.display='none';go('Map');var b=S.cur||[40.3569,71.2842],n=0,off=S.terr.length*0.0012;S.pts=[];S.segs=[];S.follow=true;RS=newRS();msg(t('simMsg'));
+ S.sim=setInterval(function(){var a=n/36*2*Math.PI;onPos(b[0]+off+0.0006*Math.sin(a),b[1]+0.00078*(Math.cos(a)-1),5,1);n++;if(n>38){clearInterval(S.sim);S.sim=null;endRun();btn();draw()}},250);btn()}
 $('bGo').onclick=start;
 $('bLoc').onclick=function(){S.follow=true;if(S.cur){map.setView(S.cur,18);return}navigator.geolocation&&navigator.geolocation.getCurrentPosition(function(e){onPos(e.coords.latitude,e.coords.longitude,e.coords.accuracy)},function(er){msg(t('gpsErr',er.message))},{enableHighAccuracy:true,timeout:15000})};
 
-function go(n){document.querySelectorAll('.scr').forEach(function(e){e.classList.remove('on')});$('s'+n).classList.add('on');
- document.querySelectorAll('#nav button').forEach(function(b){b.classList.toggle('on',b.dataset.n===n)});
- if(n==='Map')setTimeout(function(){map.invalidateSize()},50);if(n==='Act')rAct();if(n==='Ach')rAch();if(n==='Prof')rProf();if(n==='Search')doSearch()}
-document.querySelectorAll('#nav button').forEach(function(b){b.onclick=function(){if(b.dataset.n==='Menu'){openMenu();return}go(b.dataset.n)}});
-function openMenu(){rMenu();$('menu').style.display='block'}
-$('bAv').onclick=function(){go('Prof')};$('bSrch').onclick=function(){go('Search')};$('mx').onclick=function(){$('menu').style.display='none';rAct()};
+document.querySelectorAll('#nav button').forEach(function(b){b.onclick=function(){var ic=b.querySelector('svg');if(b.dataset.n==='Menu'){openMenu(ic);return}go(b.dataset.n,ic)}});
+function openMenu(from){rMenu();ovOpen('menu',from)}
+$('bAv').onclick=function(){go('Prof',this)};$('bSrch').onclick=function(){go('Search',this)};$('mx').onclick=function(){ovClose('menu',rAct)};
 
 function dayStat(k){var ts=S.terr.filter(function(x){return dk(new Date(x.t))===k});return{m:D[k]||0,n:ts.length,a:ts.reduce(function(s,x){return s+x.area},0)}}
 function ring(r,c,f){var C=2*Math.PI*r;return '<circle cx="85" cy="85" r="'+r+'" fill="none" stroke="var(--bd)" stroke-width="12"/><circle cx="85" cy="85" r="'+r+'" fill="none" stroke="'+c+'" stroke-width="12" stroke-linecap="round" stroke-dasharray="'+(C*Math.min(1,f))+' '+C+'" transform="rotate(-90 85 85)"/>'}
@@ -292,12 +458,12 @@ function rAct(){var loc={uz:'uz-Latn',ru:'ru',en:'en'}[P.lang],d=new Date(),dy=(
  $('rings').innerHTML='<defs><linearGradient id="fireG" x1="0" y1="1" x2="1" y2="0"><stop offset="0" style="stop-color:var(--f3)"/><stop offset=".5" style="stop-color:var(--f2)"/><stop offset="1" style="stop-color:var(--f1)"/></linearGradient></defs>'+ring(75,'url(#fireG)',kc/P.gc)+ring(57,'var(--ac)',steps/P.gs)+ring(39,'var(--g2)',km/5);
  $('leg').innerHTML='<div><i style="background:linear-gradient(135deg,var(--f1),var(--f2) 50%,var(--f3))"></i>'+t('cal')+'<small>'+(ok?kc+'/'+P.gc:'—')+'</small></div><div><i style="background:var(--ac)"></i>'+t('steps')+'<small>'+(ok?steps+'/'+P.gs:'—')+'</small></div><div><i style="background:var(--g2)"></i>'+t('dist')+'<small>'+km.toFixed(2)+' '+t('ukm')+'</small></div>';
  $('hW').textContent=P.w>0?P.w+' '+t('kg'):t('enter')+' '+t('kg');$('hH').textContent=P.h>0?P.h+' '+t('cm'):t('enter')+' '+t('cm')}
-$('wP').onclick=function(){wk--;rAct()};$('wN').onclick=function(){if(wk<0){wk++;rAct()}};$('hW').onclick=$('hH').onclick=openMenu;
+$('wP').onclick=function(){wk--;rAct()};$('wN').onclick=function(){if(wk<0){wk++;rAct()}};$('hW').onclick=function(){openMenu(this)};$('hH').onclick=function(){openMenu(this)};
 function rows(a){return a.map(function(r){return '<div class="kv"><span>'+r[0]+'</span><b>'+r[1]+'</b></div>'}).join('')}
-function rAch(){var s=dayStat(dk(new Date())),tm=0,ta=0;for(var k in D)tm+=D[k];ta=totalArea();var rk='—';
+function rAch(){rStk();var s=dayStat(dk(new Date())),tm=0,ta=0;for(var k in D)tm+=D[k];ta=totalArea();var rk='—';
  $('c1').innerHTML=rows([[t('dist'),fd(s.m)],[t('ttcount'),s.n],[t('ttarea'),fa(s.a)],[t('rank'),rk]]);
  $('c2h').textContent=t('total')+' · '+t('since')+' '+FIRST;$('c2').innerHTML=rows([[t('dist'),fd(tm)],[t('tcount'),S.terr.length],[t('tarea'),fa(ta)],[t('rank'),rk]]);if(U)loadRanks()}
-function rProf(){$('pn').value=P.name;$('pr').value=P.region;$('pp').value=P.phone;$('pe').value=P.email;$('pi').value=P.insta;pav()}
+function rProf(){pstUpd();$('pn').value=P.name;$('pr').value=P.region;$('pp').value=P.phone;$('pe').value=P.email;$('pi').value=P.insta;pav()}
 function pav(){var u=P.photo?'url('+P.photo+')':'';$('av').style.backgroundImage=u;$('av').classList.toggle('h',!!P.photo);$('bAv').style.backgroundImage=u;$('bAv').textContent=P.photo?'':'👤'}
 [['pn','name'],['pr','region'],['pp','phone'],['pe','email'],['pi','insta']].forEach(function(f){$(f[0]).oninput=function(){P[f[1]]=this.value;sv('hudud:p',P);schedSync()}});
 $('ph').onchange=function(){var f=this.files[0];if(!f)return;var r=new FileReader();r.onload=function(){var im=new Image();im.onload=function(){var c=document.createElement('canvas'),s=Math.min(im.width,im.height);c.width=c.height=160;c.getContext('2d').drawImage(im,(im.width-s)/2,(im.height-s)/2,s,s,0,0,160,160);P.photo=c.toDataURL('image/jpeg',.8);sv('hudud:p',P);pav();schedSync()};im.src=r.result};r.readAsDataURL(f)};
@@ -309,7 +475,7 @@ $('mS').onclick=sim;$('mD').onclick=function(){if(!confirm(t('confirm')))return;
 function theme(){setTiles();if(P.theme==='auto')document.documentElement.removeAttribute('data-theme');else document.documentElement.setAttribute('data-theme',P.theme)}
 function lang(){document.documentElement.lang=P.lang;document.querySelectorAll('[data-i]').forEach(function(e){e.textContent=t(e.dataset.i)});
  $('pn').placeholder=t('pname');$('pr').placeholder=t('region');$('pp').placeholder=t('phone');$('pe').placeholder=t('email');$('pi').placeholder=t('insta');$('q').placeholder=t('searchPh');
- var mo=$('mM').options;mo[0].text=t('auto');mo[1].text=t('mstd');mo[2].text=t('msat');mo[3].text=t('mdark');var o=$('mT').options;o[0].text=t('auto');o[1].text=t('dark');o[2].text=t('light');$('mS').textContent=t('test');$('mD').textContent=t('wipe');$('mI').textContent=t('install');$('abS').textContent=t('about');$('abB').innerHTML=aboutHtml();
+ var mo=$('mM').options;mo[0].text=t('auto');mo[1].text=t('mstd');mo[2].text=t('msat');mo[3].text=t('mdark');var o=$('mT').options;o[0].text=t('auto');o[1].text=t('dark');o[2].text=t('light');$('mS').textContent=t('test');$('mD').textContent=t('wipe');$('mI').textContent=t('install');$('mA').textContent=t('about');aboutRender();fmUpd();$('bMine').setAttribute('aria-label',t('fmine'));pstUpd();
  btn();draw();rAct();rAch();pav();lang2()}
 document.querySelectorAll('#lang button').forEach(function(b){b.onclick=function(){P.lang=b.dataset.l;sv('hudud:p',P);sv('hudud:lang',1);$('lang').style.display='none';lang()}});
 if(!hasLang)$('lang').style.display='flex';
@@ -320,7 +486,7 @@ var SB=null,U=null,syT=null,qT=null,seT=null;
 try{SB=supabase.createClient('https://nsecuzpthdypvqiremgu.supabase.co','sb_publishable_uvO1x11D2RDn51eK_sHecg_7hpiKKPf')}catch(e){}
 function aMsg(m){$('aM').textContent=m||''}
 function lang2(){$('au').placeholder=t('uname');$('ap').placeholder=t('pass')}
-function rAuth(){$('aIn').style.display=U?'none':'block';$('aOut').style.display=U?'block':'none';if(U){$('aMail').textContent=U.email;$('aPub').checked=!!P.pub;setTimeout(loadOthers,500);setTimeout(loadNotes,900);setTimeout(pullAll,300)}else{OL.clearLayers();$('nt').innerHTML='';NS.notes=[];updBell()}}
+function rAuth(){$('aIn').style.display=U?'none':'block';$('aOut').style.display=U?'block':'none';if(U){$('aMail').textContent=U.email;$('aPub').checked=!!P.pub;setTimeout(loadOthers,500);setTimeout(loadNotes,900);setTimeout(pullAll,300)}else{OL.clearLayers();$('nt').innerHTML='';NS.notes=[];if(FM.m==='player')fmSet(null);updBell()}}
 function syncP(full){if(!SB||!U)return;var u=U.user_metadata&&U.user_metadata.username;if(!u)return;
  var pr={id:U.id,username:u},co={id:U.id};
  [['name'],['region'],['photo']].forEach(function(f){if(full||P[f[0]])pr[f[0]]=P[f[0]]||''});
@@ -360,7 +526,7 @@ function doSearch(){var o=$('qr'),s=$('q').value.trim().replace(/[%,()*]/g,'');o
    if(x.photo)a.style.backgroundImage='url("'+x.photo.replace(/["()\\]/g,'')+'")';
    var b=document.createElement('div');b.innerHTML='<b></b><br><small style="color:var(--mu)"></small>';
    b.firstChild.textContent=x.name||x.username;b.lastChild.textContent='@'+x.username+(x.region?' · '+x.region:'');
-   c.appendChild(a);c.appendChild(b);c.onclick=function(){openPv(x)};o.appendChild(c)})})}
+   c.appendChild(a);c.appendChild(b);c.onclick=function(){openPv(x,c)};o.appendChild(c)})})}
 var stT=null,stF=false;
 var OL=L.layerGroup().addTo(map),olT=null,PC={},cB=false;
 function hcol(id){var h=0;for(var i=0;i<id.length;i++)h=(h*31+id.charCodeAt(i))%150;return 'hsl('+(h+185)+',70%,55%)'}
@@ -380,17 +546,17 @@ function expCard(i,bn){var e=document.createElement('div');e.className='nc ex';v
 function noteCard(x,bn){var p=PC[x.by_id]||{},e=document.createElement('div');e.className='nc'+(x.seen&&!bn?' old':'');
  var a=document.createElement('div');a.className='nav2';a.style.borderColor=hcol(x.by_id);if(p.photo)a.style.backgroundImage='url("'+p.photo.replace(/["()\\]/g,'')+'")';else a.textContent=(p.name||p.username||'?').charAt(0).toUpperCase();
  var tx=document.createElement('div');tx.className='ntx';var sp=document.createElement('span');sp.textContent=t('took',p.name||p.username||'?').replace('{1}',fa(x.lost_m2));var sm=document.createElement('small');sm.textContent=agoS(x.created_at)+(x.seen&&!bn?' · '+nt('seen'):'');tx.appendChild(sp);tx.appendChild(sm);e.appendChild(a);e.appendChild(tx);
- if(bn){var b=document.createElement('button');b.textContent=nt('prof');b.onclick=function(){e.remove();if(p.id)openPv(p)};e.appendChild(b);var c=document.createElement('button');c.className='ng';c.textContent='✕';c.onclick=function(){e.remove()};e.appendChild(c)}
- else e.onclick=function(){if(p.id){$('ntp').style.display='none';openPv(p)}};
+ if(bn){var b=document.createElement('button');b.textContent=nt('prof');b.onclick=function(){var rr=rcOf(b);e.remove();if(p.id)openPv(p,rr)};e.appendChild(b);var c=document.createElement('button');c.className='ng';c.textContent='✕';c.onclick=function(){e.remove()};e.appendChild(c)}
+ else e.onclick=function(){if(p.id){var rr=rcOf(e);$('ntp').style.display='none';openPv(p,rr)}};
  return e}
 function showBanner(el){var box=$('nt');box.appendChild(el);while(box.children.length>2)box.removeChild(box.firstChild);setTimeout(function(){if(el.parentNode)el.parentNode.removeChild(el)},8000)}
-function updBell(){var b=$('bNt');if(!U){b.style.display='none';return}b.style.display='flex';var n=NS.notes.filter(function(x){return!x.seen}).length;if(expInfo()&&ld('hudud:expSeen','')!==ds())n++;var bd=$('bNb');bd.textContent=n>9?'9+':n;bd.style.display=n?'flex':'none'}
-function openNtp(){var l=$('ntl');l.innerHTML='';$('ntt').textContent=nt('title');var ei=expInfo();if(ei)l.appendChild(expCard(ei,false));NS.notes.forEach(function(x){l.appendChild(noteCard(x,false))});
+function updBell(){var b=$('bNt');$('bSrch').style.right=U?'70px':'12px';if(!U){b.style.display='none';return}b.style.display='flex';var n=NS.notes.filter(function(x){return!x.seen}).length;if(expInfo()&&ld('hudud:expSeen','')!==ds())n++;var bd=$('bNb');bd.textContent=n>9?'9+':n;bd.style.display=n?'flex':'none'}
+function openNtp(from){var l=$('ntl');l.innerHTML='';$('ntt').textContent=nt('title');var ei=expInfo();if(ei)l.appendChild(expCard(ei,false));NS.notes.forEach(function(x){l.appendChild(noteCard(x,false))});
  if(!l.children.length){var e=document.createElement('div');e.className='card soon';e.style.padding='24px';e.textContent=nt('none');l.appendChild(e)}
- $('ntp').style.display='block';sv('hudud:expSeen',ds());
+ ovOpen('ntp',from);sv('hudud:expSeen',ds());
  var ids=NS.notes.filter(function(x){return!x.seen}).map(function(x){return x.id});NS.notes.forEach(function(x){x.seen=true});updBell();
  if(ids.length&&SB)SB.from('notes').update({seen:true}).in('id',ids).then(function(r){if(r&&r.error)msg(t('authErr',r.error.message))})}
-$('bNt').onclick=openNtp;$('ntx').onclick=function(){$('ntp').style.display='none'};
+$('bNt').onclick=function(){openNtp(this)};$('ntx').onclick=function(){ovClose('ntp')};
 function loadNotes(){if(!SB||!U){updBell();return}
  SB.from('notes').select('id,by_id,lost_m2,created_at,seen').order('created_at',{ascending:false}).limit(20).then(function(r){var d=r.data||[];
   var ids=d.map(function(x){return x.by_id}).filter(function(v,i,a){return a.indexOf(v)===i&&!PC[v]});
@@ -410,16 +576,20 @@ function loadOthers(){if(!SB||!U||map.getZoom()<12){OL.clearLayers();return}
  SB.rpc('parcels_in',{minlon:b.getWest(),minlat:b.getSouth(),maxlon:b.getEast(),maxlat:b.getNorth()}).then(function(r){
   var d=r.data||[],need=[];d.forEach(function(x){if(x.uid!==U.id&&!PC[x.uid]&&need.indexOf(x.uid)<0)need.push(x.uid)});
   var go=function(){OL.clearLayers();var best={};
-   d.forEach(function(x){var me=x.uid===U.id,c=me?'#3ddc84':hcol(x.uid),p=PC[x.uid]||{id:x.uid};
-    var g=L.geoJSON({type:'Feature',geometry:x.geo},{style:{color:c,weight:2,fillColor:c,fillOpacity:me?.35:.3}}).addTo(OL);var dd=dleft(x);if(dd!=null)g.bindTooltip(t('left',dd),{sticky:true});
-    if(!me){g.on('click',function(){openPv(p)});if(!best[x.uid]||x.ar>best[x.uid].ar)best[x.uid]=x}});
+   d.forEach(function(x){var me=x.uid===U.id,c=me?'#3ddc84':hcol(x.uid),p=PC[x.uid]||{id:x.uid},foc=FM.m==='player',isF=foc&&x.uid===FM.id;
+    if(FM.m==='mine'&&!me)return;
+    var sty=foc?(isF?{color:c,weight:3,fillColor:c,fillOpacity:.5}:{color:c,weight:1,opacity:.35,fillColor:c,fillOpacity:.06}):{color:c,weight:2,fillColor:c,fillOpacity:me?.35:.3};
+    var g=L.geoJSON({type:'Feature',geometry:x.geo},{style:sty,interactive:!(foc&&!isF)}).addTo(OL);
+    if(foc&&!isF)return;
+    var dd=dleft(x);if(dd!=null)g.bindTooltip(t('left',dd),{sticky:true});
+    if(!me){g.on('click',function(ev){openPv(p,ptRect(ev))});if(!best[x.uid]||x.ar>best[x.uid].ar)best[x.uid]=x}});
    Object.keys(best).forEach(function(id){var x=best[id],p=PC[id]||{id:id},ring=x.geo.coordinates[0][0],la=0,lo=0;
     ring.forEach(function(q){lo+=q[0];la+=q[1]});la/=ring.length;lo/=ring.length;
     var e=document.createElement('div'),a=document.createElement('div'),n=document.createElement('div');
     e.className='pm';a.className='pa';n.className='pn';a.style.borderColor=hcol(id);
     if(p.photo)a.style.backgroundImage='url("'+p.photo.replace(/["()\\]/g,'')+'")';else a.textContent=(p.name||p.username||'?').charAt(0).toUpperCase();
     n.textContent=p.name||p.username||'';e.appendChild(a);e.appendChild(n);
-    L.marker([la,lo],{icon:L.divIcon({html:e,className:'',iconSize:[70,64],iconAnchor:[35,24]})}).addTo(OL).on('click',function(){openPv(p)})})};
+    L.marker([la,lo],{icon:L.divIcon({html:e,className:'',iconSize:[70,64],iconAnchor:[35,24]})}).addTo(OL).on('click',function(ev){openPv(p,ptRect(ev))})})};
   if(!need.length){go();return}
   SB.from('profiles').select('id,username,name,region,photo').in('id',need).then(function(q){(q.data||[]).forEach(function(p){PC[p.id]=p});go()})})}
 map.on('moveend',function(){clearTimeout(olT);olT=setTimeout(loadOthers,600)});
@@ -447,18 +617,31 @@ function loadRanks(){var td=dk(new Date()),m=D[td]||0,ta=totalArea();[$('t1'),$(
   SB.rpc('my_area').then(function(r){var a=r.data&&r.data[0];if(!a)return;$('c2').children[2].lastChild.textContent=fa(a.ar);if(a.ar>0)bt.textContent='#'+a.rnk+' / '+Math.max(Number(a.total_n),Number(a.rnk))});
   SB.from('daily').select('user_id,meters,profiles(username,name)').eq('day',td).gt('meters',0).order('meters',{ascending:false}).limit(10).then(function(r){listRows($('t1'),r.data,function(x){return fd(x.meters)},function(x){return x.user_id})});
   SB.rpc('area_board',{lim:10}).then(function(r){listRows($('t2'),(r.data||[]).map(function(x){return{profiles:{name:x.nm,username:x.uname},ar:x.ar,uid:x.uid}}),function(x){return fa(x.ar)},function(x){return x.uid})})})}
-function openPv(x){var B=$('pvB');$('pvT').textContent='@'+(x.username||'');B.innerHTML='';
- var h=document.createElement('div');h.style.cssText='display:flex;gap:14px;align-items:center;margin-bottom:12px';
- var a=document.createElement('div');a.style.cssText='width:92px;height:92px;border-radius:50%;border:2px solid var(--ac);background:var(--cd) center/cover;flex:none';
- if(x.photo)a.style.backgroundImage='url("'+x.photo.replace(/["()\\]/g,'')+'")';
- var n=document.createElement('div');n.innerHTML='<b style="font-size:19px"></b><br><span style="color:var(--mu)"></span>';n.firstChild.textContent=x.name||x.username;n.lastChild.textContent=x.region||'';
- h.appendChild(a);h.appendChild(n);B.appendChild(h);
- var c=document.createElement('div');c.className='card';B.appendChild(c);$('pv').style.display='block';
+function dqf(td){return SB.from('daily').select('user_id',{count:'exact',head:true}).eq('day',td)}
+function openPv(x,from){var B=$('pvB'),td=dk(new Date());$('pvT').textContent='@'+(x.username||'');B.innerHTML='';
+ var h=document.createElement('div');h.className='phero';
+ var a=document.createElement('div');a.className='pav';
+ if(x.photo)a.style.backgroundImage='url("'+x.photo.replace(/["()\\]/g,'')+'")';else a.textContent=(x.name||x.username||'?').charAt(0).toUpperCase();
+ var n=document.createElement('div');n.className='pnm';n.textContent=x.name||x.username||'';
+ var g=document.createElement('div');g.className='prg';g.textContent=x.region||'';
+ h.appendChild(a);h.appendChild(n);h.appendChild(g);B.appendChild(h);
+ var mb=document.createElement('button');mb.className='s pmapb';mb.style.display='none';mb.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9z"/></svg><span></span>';mb.lastChild.textContent=t('fshow');B.appendChild(mb);
+ var c=document.createElement('div');c.className='card pc';B.appendChild(c);
+ var c1=document.createElement('div');c1.className='card';c1.innerHTML='<h3></h3><div></div>';c1.firstChild.textContent=t('today');B.appendChild(c1);
+ var c2=document.createElement('div');c2.className='card';c2.innerHTML='<h3></h3><div></div>';c2.firstChild.textContent=t('total');B.appendChild(c2);
+ var d1=c1.lastChild,d2=c2.lastChild;d1.innerHTML='<div class="sh"></div>';d2.innerHTML='<div class="sh"></div><div class="sh"></div>';
+ ovOpen('pv',from);
  SB.from('contacts').select('phone,email,insta').eq('id',x.id).eq('is_public',true).then(function(r){var d=r.data&&r.data[0],ls=[];
-  if(d){if(d.phone)ls.push(['📞',d.phone,'tel:'+d.phone.replace(/[^0-9+]/g,'')]);if(d.email)ls.push(['✉️',d.email,'mailto:'+d.email]);if(d.insta)ls.push(['📷',d.insta,'https://instagram.com/'+d.insta.replace(/[^A-Za-z0-9._]/g,'')])}
+  if(d){if(d.phone)ls.push(['p-ph',d.phone,'tel:'+d.phone.replace(/[^0-9+]/g,'')]);if(d.email)ls.push(['p-em',d.email,'mailto:'+d.email]);if(d.insta)ls.push(['p-in',d.insta,'https://instagram.com/'+d.insta.replace(/[^A-Za-z0-9._]/g,'')])}
   if(!ls.length){c.className='card soon';c.style.padding='20px';c.textContent=t('hidden');return}
-  ls.forEach(function(l){var e=document.createElement('div');e.className='kv';var m=document.createElement('a');m.textContent=l[0]+' '+l[1];m.href=l[2];m.style.color='var(--ac)';m.target='_blank';m.rel='noopener';e.appendChild(m);c.appendChild(e)})})}
-$('pvx').onclick=function(){$('pv').style.display='none'};
+  ls.forEach(function(l){var e=document.createElement('a');e.className='pcr '+l[0];e.textContent=l[1];e.href=l[2];e.target='_blank';e.rel='noopener';c.appendChild(e)})});
+ SB.from('daily').select('meters').eq('user_id',x.id).eq('day',td).then(function(r){var m=r.data&&r.data[0]?(+r.data[0].meters||0):0;d1.innerHTML=rows([[t('dist'),fd(m)],[t('rank'),'—']]);
+  if(m>0)Promise.all([cnt(dqf(td).gt('meters',m)),cnt(dqf(td).gt('meters',0))]).then(function(q){d1.lastChild.lastChild.textContent='#'+(q[0]+1)+' / '+Math.max(q[1],q[0]+1)})});
+ Promise.all([SB.from('stats').select('total_m,terr_count').eq('id',x.id),SB.rpc('player_area',{pid:x.id})]).then(function(rs){var s=(rs[0].data&&rs[0].data[0])||{},p=rs[1].error?null:(rs[1].data&&rs[1].data[0]),ok=!!(p&&p.ar>0);
+  d2.innerHTML=rows([[t('dist'),fd(+s.total_m||0)],[t('tcount'),+s.terr_count||0],[t('tarea'),p?fa(p.ar):'—'],[t('rank'),ok?'#'+p.rnk+' / '+Math.max(Number(p.total_n),Number(p.rnk)):'—']]);
+  if(ok&&p.minlon!=null&&p.minlat!=null&&p.maxlon!=null&&p.maxlat!=null){mb.style.display='flex';mb.onclick=function(){ovClose('pv',function(){$('ntp').style.display='none';go('Map');S.follow=false;fmSet('player',x.id,x.username||x.name||'');try{map.fitBounds([[p.minlat,p.minlon],[p.maxlat,p.maxlon]],{maxZoom:18,padding:[50,50]})}catch(e){}})}}
+ }).catch(function(){d2.innerHTML=''})}
+$('pvx').onclick=function(){ovClose('pv')};
 $('q').oninput=function(){clearTimeout(qT);qT=setTimeout(doSearch,350)};
 $('aS1').onclick=function(){auth(false)};$('aS2').onclick=function(){auth(true)};
 $('aS3').onclick=function(){SB.auth.signOut().then(function(){U=null;['name','region','phone','email','insta','photo','h','w'].forEach(function(k){P[k]=''});P.pub=false;P.share=true;P.gc=300;P.gs=6000;sv('hudud:p',P);rProf();rMenu();rAuth()})};
