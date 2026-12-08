@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Hudud</title>
+<title>ZoneRunner</title>
 <meta name="theme-color" content="#101712">
 <meta name="mobile-web-app-capable" content="yes">
 <link rel="manifest" href="manifest.webmanifest">
@@ -286,7 +286,7 @@ input.sw:checked{background:var(--ac)}input.sw:checked::after{transform:translat
 <div id="abo"><h2><span id="aboT"></span><button id="abx" aria-label="Close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></h2><div id="aboB"></div></div>
 <div id="npw"><div class="card"><h3 id="npT"></h3><div class="fld"><span class="fi"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><input id="np1" type="password" autocomplete="new-password"></div><button class="s pri" id="npS" type="button"></button><div id="npM" style="font-size:12px;color:var(--mu);margin-top:8px"></div></div></div>
 <div id="shr"><div class="shw"><h3 id="shT"></h3><canvas id="shc" width="1080" height="1350"></canvas><div class="shb"><button class="s" id="shb"></button><button class="s" id="shx2"></button></div></div></div>
-<div id="lang"><div class="lw"><img src="logo-full.png" alt=""><h2>Hudud</h2><p style="color:var(--mu)">Tilni tanlang · Выберите язык · Choose language</p>
+<div id="lang"><div class="lw"><img src="logo-full.png" alt=""><h2>ZoneRunner</h2><p style="color:var(--mu)">Tilni tanlang · Выберите язык · Choose language</p>
 <button data-l="uz">Oʻzbekcha</button><button data-l="ru">Русский</button><button data-l="en">English</button></div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.1/dist/umd/supabase.js"></script>
@@ -374,7 +374,7 @@ function drawCard(r){var c=$('shc'),x=c.getContext('2d'),W=1080,H=1350,F='system
  var g=x.createRadialGradient(W/2,600,60,W/2,600,780);g.addColorStop(0,'rgba(61,220,132,.16)');g.addColorStop(1,'rgba(61,220,132,0)');x.fillStyle=g;x.fillRect(0,0,W,H);
  x.strokeStyle='rgba(255,255,255,.04)';x.lineWidth=2;for(var gx=0;gx<=W;gx+=90){x.beginPath();x.moveTo(gx,0);x.lineTo(gx,H);x.stroke()}for(var gy=0;gy<=H;gy+=90){x.beginPath();x.moveTo(0,gy);x.lineTo(W,gy);x.stroke()}
  x.save();x.translate(60,52);x.scale(1.75,1.75);x.beginPath();[[32,3],[58,18],[58,46],[32,61],[6,46],[6,18]].forEach(function(q,i){if(i)x.lineTo(q[0],q[1]);else x.moveTo(q[0],q[1])});x.closePath();x.strokeStyle='#d9bd7a';x.lineWidth=1.5;x.lineJoin='round';x.stroke();try{x.fillStyle='#f3ead8';x.fill(new Path2D(ZP))}catch(e){}x.restore();
- x.textBaseline='alphabetic';x.fillStyle='#d9bd7a';x.font='600 54px '+F;var xp=196;'HUDUD'.split('').forEach(function(ch){x.fillText(ch,xp,126);xp+=x.measureText(ch).width+12});
+ x.textBaseline='alphabetic';x.fillStyle='#d9bd7a';x.font='600 46px '+F;var xp=196;'ZONERUNNER'.split('').forEach(function(ch){x.fillText(ch,xp,124);xp+=x.measureText(ch).width+10});
  x.textAlign='right';x.fillStyle='#8fa095';x.font='400 30px '+F;x.fillText(fdate(new Date()),W-64,124);x.textAlign='left';
  var un=U&&U.user_metadata&&U.user_metadata.username,nm=P.name||(un?'@'+un:'');if(nm){x.fillStyle='#e8f0ea';x.font='600 44px '+F;x.fillText(nm,64,224)}
  var px=64,py=262,pw=952,ph=690;rrect(x,px,py,pw,ph,36);x.fillStyle='#12161b';x.fill();x.strokeStyle='rgba(255,255,255,.08)';x.lineWidth=2;x.stroke();
@@ -394,36 +394,36 @@ function drawCard(r){var c=$('shc'),x=c.getContext('2d'),W=1080,H=1350,F='system
  x.fillStyle='#d9bd7a';x.font='400 32px '+F;x.fillText(t('by'),W/2,1262);x.textAlign='left'}
 function showShare(r){try{drawCard(r)}catch(e){return}$('shT').textContent=t('shTitle');$('shb').textContent=t('shbtn');$('shx2').textContent=t('ok');$('shr').style.display='flex'}
 $('shx2').onclick=function(){$('shr').style.display='none'};
-$('shb').onclick=function(){$('shc').toBlob(function(b){if(!b)return;var f=null;try{f=new File([b],'hudud.png',{type:'image/png'})}catch(e){}
- if(f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'Hudud'}).catch(function(){})}
- else{var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='hudud.png';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},2000)}},'image/png')};
+$('shb').onclick=function(){$('shc').toBlob(function(b){if(!b)return;var f=null;try{f=new File([b],'zonerunner.png',{type:'image/png'})}catch(e){}
+ if(f&&navigator.canShare&&navigator.canShare({files:[f]})){navigator.share({files:[f],title:'ZoneRunner'}).catch(function(){})}
+ else{var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='zonerunner.png';document.body.appendChild(a);a.click();setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},2000)}},'image/png')};
 /* about */
 var AB2={
-uz:{i:'<b>Hudud: yugurib yoki yurib hudud egallang!</b><br>Xaritada yo‘l bosib, halqa yoping va o‘sha maydon sizniki bo‘ladi. Hududingizni kengaytiring, reytingda ko‘tariling va do‘stlaringiz bilan bellashing.',c:'Aloqa',cs:'Xato yoki taklif bo‘lsa yozing:',sec:[
+uz:{i:'<b>ZoneRunner: yugurib yoki yurib hudud egallang!</b><br>Xaritada yo‘l bosib, halqa yoping va o‘sha maydon sizniki bo‘ladi. Hududingizni kengaytiring, reytingda ko‘tariling va do‘stlaringiz bilan bellashing.',c:'Aloqa',cs:'Xato yoki taklif bo‘lsa yozing:',sec:[
 ['Qanday o‘ynaladi',[['play','<b>Boshlash</b> tugmasini bosing va yuring yoki yuguring.'],['loop','O‘z yo‘lingizni kesib o‘ting yoki boshlang‘ich nuqtaga qaytib keling: halqa yopiladi va ichidagi maydon sizniki bo‘ladi.'],['ruler','Halqa kamida 100 m uzunlikda bo‘lsin. Boshlang‘ich nuqtaga 25 m dan yaqin kelganda u yopiladi.'],['hour','Hudud 30 kun sizniki bo‘lib turadi. Bosganingizda necha kun qolgani ko‘rinadi. Uni qayta egallab yangilashingiz mumkin.'],['swords','Boshqa o‘yinchining hududini kesib o‘tsangiz, kesishgan qismi sizniki bo‘ladi, unga esa xabar boradi.']]],
 ['Imkoniyatlar',[['flame','Kuniga kamida 1 km yursangiz, ketma-ket kunlar seriyasi oshadi. U Yutuqlar va Profil sahifasida ko‘rinadi.'],['bell','Qo‘ng‘iroqcha hududingiz kesilgani va muddati tugayotgani haqida xabar beradi.'],['hex','Xaritadagi olti burchakli tugma faqat o‘z hududlaringizni ko‘rsatadi.'],['user','Boshqa o‘yinchi hududini bossangiz, uning profili va statistikasi ochiladi, hududlarini xaritada alohida ko‘rish mumkin.'],['share','Yugurish tugagach, natijani rasm qilib ulashing.']]],
 ['Adolatli o‘yin',[['car','Soatiga 20 km dan tez harakat (mashina, velosiped) hisobga olinmaydi.'],['gps','GPS aniqligi past bo‘lsa, nuqta qabul qilinmaydi.']]],
 ['Maxfiylik',[['lock','Yurgan yo‘lingiz serverga yuborilmaydi, faqat yopilgan hudud shakli saqlanadi.'],['eyeoff','Hududingizni boshqalardan yashirish mumkin: menyudagi ulashish belgisini o‘chirib qo‘ying.'],['phone','Telefon, email va Instagram faqat siz “ommaga ochiq” belgisini qo‘ysangiz ko‘rinadi.']]],
 ['Xavfsizlik',[['warn','Yo‘lda, transport yaqinida va qorong‘uda ehtiyot bo‘ling, telefonga emas, atrofga qarang.']]],
 ['Xarita',[['map','© OpenStreetMap, Esri']]]]},
-ru:{i:'<b>Hudud: захватывайте территории бегом и ходьбой!</b><br>Проходите путь по карте и замыкайте круг: площадь внутри станет вашей. Расширяйте территорию, поднимайтесь в рейтинге и соревнуйтесь с друзьями.',c:'Контакты',cs:'Об ошибках и предложениях пишите:',sec:[
+ru:{i:'<b>ZoneRunner: захватывайте территории бегом и ходьбой!</b><br>Проходите путь по карте и замыкайте круг: площадь внутри станет вашей. Расширяйте территорию, поднимайтесь в рейтинге и соревнуйтесь с друзьями.',c:'Контакты',cs:'Об ошибках и предложениях пишите:',sec:[
 ['Как играть',[['play','Нажмите <b>Старт</b> и идите или бегите.'],['loop','Пересеките свой путь или вернитесь к начальной точке: круг замкнётся, и площадь внутри станет вашей.'],['ruler','Длина круга не менее 100 м. Он замыкается, когда вы подходите к начальной точке ближе чем на 25 м.'],['hour','Территория остаётся вашей 30 дней. При нажатии видно, сколько дней осталось. Её можно обновить, захватив заново.'],['swords','Если вы пересечёте территорию другого игрока, пересечённая часть станет вашей, а ему придёт уведомление.']]],
 ['Возможности',[['flame','Если проходить не менее 1 км в день, растёт серия дней подряд. Она видна в Достижениях и в Профиле.'],['bell','Колокольчик сообщает, что вашу территорию пересекли или что срок скоро истекает.'],['hex','Шестиугольная кнопка на карте показывает только ваши территории.'],['user','Нажмите на территорию другого игрока: откроется его профиль и статистика, а территории можно выделить на карте.'],['share','После забега поделитесь результатом в виде картинки.']]],
 ['Честная игра',[['car','Движение быстрее 20 км/ч (авто, велосипед) не засчитывается.'],['gps','При низкой точности GPS точка не принимается.']]],
 ['Конфиденциальность',[['lock','Ваш маршрут не отправляется на сервер, сохраняется только форма замкнутой территории.'],['eyeoff','Территорию можно скрыть от других: отключите отметку «делиться» в меню.'],['phone','Телефон, email и Instagram видны только если вы отметили «публично».']]],
 ['Безопасность',[['warn','Будьте осторожны на дороге, рядом с транспортом и в темноте, смотрите по сторонам, а не в телефон.']]],
 ['Карта',[['map','© OpenStreetMap, Esri']]]]},
-en:{i:'<b>Hudud: claim territory by running or walking!</b><br>Move along the map and close a loop: the area inside becomes yours. Expand your territory, climb the rankings and compete with friends.',c:'Contact',cs:'Bugs or suggestions:',sec:[
+en:{i:'<b>ZoneRunner: claim territory by running or walking!</b><br>Move along the map and close a loop: the area inside becomes yours. Expand your territory, climb the rankings and compete with friends.',c:'Contact',cs:'Bugs or suggestions:',sec:[
 ['How to play',[['play','Tap <b>Start</b> and walk or run.'],['loop','Cross your own path or return to your starting point: the loop closes and the area inside becomes yours.'],['ruler','A loop must be at least 100 m long. It closes when you come within 25 m of the start.'],['hour','A territory stays yours for 30 days. Tap it to see how many days are left. You can refresh it by claiming it again.'],['swords','If you cross another player’s territory, the overlapping part becomes yours and they get a notification.']]],
 ['Features',[['flame','Cover at least 1 km a day to grow your day streak. It shows on the Achievements and Profile screens.'],['bell','The bell tells you when your territory is crossed or about to expire.'],['hex','The hexagon button on the map shows only your own territories.'],['user','Tap another player’s territory to open their profile and stats, and highlight their territories on the map.'],['share','After a run, share your result as a picture.']]],
 ['Fair play',[['car','Movement faster than 20 km/h (car, bike) doesn’t count.'],['gps','Points are rejected when GPS accuracy is low.']]],
 ['Privacy',[['lock','Your route is not sent to the server, only the shape of the closed territory is saved.'],['eyeoff','You can hide your territory from others: turn off the share option in the menu.'],['phone','Phone, email and Instagram are visible only if you tick “public”.']]],
 ['Safety',[['warn','Be careful near roads, traffic and in the dark. Watch your surroundings, not your phone.']]],
 ['Map',[['map','© OpenStreetMap, Esri']]]]}};
-function aboutRender(){var a=AB2[P.lang]||AB2.uz,h='<img class="ablogo" src="logo-full.png" alt="Hudud"><div class="abv">Hudud · v3.0</div><div class="card abi"><span class="aic">'+ic('run',22)+'</span><div>'+a.i+'</div></div>';
+function aboutRender(){var a=AB2[P.lang]||AB2.uz,h='<img class="ablogo" src="logo-full.png" alt="ZoneRunner"><div class="abv">ZoneRunner · v3.0</div><div class="card abi"><span class="aic">'+ic('run',22)+'</span><div>'+a.i+'</div></div>';
  a.sec.forEach(function(s){h+='<div class="card abc"><h3>'+s[0]+'</h3>'+s[1].map(function(r){return '<div class="abr"><span class="aic">'+ic(r[0],20)+'</span><div>'+r[1]+'</div></div>'}).join('')+'</div>'});
  h+='<div class="card abc"><h3>'+a.c+'</h3><div class="abr" style="border:0;padding-bottom:2px"><div>'+a.cs+'</div></div><a class="abl ab-m" href="mailto:niyozaliyevzokirjon@gmail.com">niyozaliyevzokirjon@gmail.com</a><a class="abl ab-t" href="https://t.me/Zokki_93" target="_blank" rel="noopener">Telegram: @Zokki_93</a></div>';
- h+='<div class="abf"><div class="abz"><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><polygon points="32,3 58,18 58,46 32,61 6,46 6,18" fill="none" stroke="#d9bd7a" stroke-width="1.6" stroke-linejoin="round"/><path d="'+ZP+'" fill="#f3ead8"/></svg></div><b>'+t('by')+'</b>Hudud · v3.0</div>';
+ h+='<div class="abf"><div class="abz"><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><polygon points="32,3 58,18 58,46 32,61 6,46 6,18" fill="none" stroke="#d9bd7a" stroke-width="1.6" stroke-linejoin="round"/><path d="'+ZP+'" fill="#f3ead8"/></svg></div><b>'+t('by')+'</b>ZoneRunner · v3.0</div>';
  $('aboT').textContent=t('about');$('aboB').innerHTML=h}
 $('mA').onclick=function(){ovOpen('abo',this)};$('abx').onclick=function(){ovClose('abo')};
 /* auth v3 */

@@ -1,4 +1,4 @@
-var V='hudud-v8';
+var V='hudud-v10';
 var SHELL=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','logo-full.png',
 'bg-ikat2.jpg','bg-ikat3.jpg','bg-ikat4.jpg','bg-ikat5.jpg','bg-ikat6.jpg','bg-ikat7.jpg',
 'https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css',
