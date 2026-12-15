@@ -1,0 +1,53 @@
+name: Android APK
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Paketlarni o'rnatish
+        run: npm install
+
+      - name: Veb fayllarni tayyorlash
+        run: node prepare.js
+
+      - name: Android loyihasini yaratish
+        run: npx cap add android
+
+      - name: Ruxsatlar va ikonka
+        run: node patch.js
+
+      - name: Sinxronlash
+        run: npx cap sync android
+
+      - name: Doimiy imzo kaliti
+        run: |
+          mkdir -p ~/.android
+          cp zr-debug.keystore ~/.android/debug.keystore
+
+      - name: APK yig'ish
+        working-directory: android
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: APK nomini o'zgartirish
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk ZoneRunner.apk
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ZoneRunner-APK
+          path: ZoneRunner.apk
